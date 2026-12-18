@@ -1,1 +1,3415 @@
-
+{
+  "mode": "automatic",
+  "paused": false,
+  "emergency_stop": false,
+  "daily_slots_bst": [
+    "09:30",
+    "13:30",
+    "16:00",
+    "21:00"
+  ],
+  "viral_times_bst": [
+    "11:00",
+    "17:00",
+    "23:00",
+    "08:00"
+  ],
+  "queue": [
+    {
+      "msg_id": 85,
+      "file_unique_id": "AgADNwoAAmersEQ",
+      "caption": "",
+      "file_size": 984214,
+      "duration": 14.464,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 86,
+      "file_unique_id": "AgADOAoAAmersEQ",
+      "caption": "",
+      "file_size": 1923939,
+      "duration": 9.31,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 87,
+      "file_unique_id": "AgADOQoAAmersEQ",
+      "caption": "",
+      "file_size": 7399853,
+      "duration": 31.832,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 88,
+      "file_unique_id": "AgADOgoAAmersEQ",
+      "caption": "",
+      "file_size": 9004223,
+      "duration": 17.32,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 89,
+      "file_unique_id": "AgADOwoAAmersEQ",
+      "caption": "",
+      "file_size": 1753667,
+      "duration": 16.205,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 90,
+      "file_unique_id": "AgADPAoAAmersEQ",
+      "caption": "",
+      "file_size": 605289,
+      "duration": 13.067,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 91,
+      "file_unique_id": "AgADPQoAAmersEQ",
+      "caption": "",
+      "file_size": 1891395,
+      "duration": 11.468,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 92,
+      "file_unique_id": "AgADPgoAAmersEQ",
+      "caption": "",
+      "file_size": 9256014,
+      "duration": 19.897,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 93,
+      "file_unique_id": "AgADPwoAAmersEQ",
+      "caption": "",
+      "file_size": 2008922,
+      "duration": 9.612,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 94,
+      "file_unique_id": "AgADQAoAAmersEQ",
+      "caption": "",
+      "file_size": 922162,
+      "duration": 13.234,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 95,
+      "file_unique_id": "AgADQgoAAmersEQ",
+      "caption": "",
+      "file_size": 2212035,
+      "duration": 11.515,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 96,
+      "file_unique_id": "AgADQwoAAmersEQ",
+      "caption": "",
+      "file_size": 2516183,
+      "duration": 30.137,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 97,
+      "file_unique_id": "AgADRAoAAmersEQ",
+      "caption": "",
+      "file_size": 1423928,
+      "duration": 9.123,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 98,
+      "file_unique_id": "AgADRQoAAmersEQ",
+      "caption": "",
+      "file_size": 2720460,
+      "duration": 20.409,
+      "width": 720,
+      "height": 720,
+      "retries": 0
+    },
+    {
+      "msg_id": 99,
+      "file_unique_id": "AgADRgoAAmersEQ",
+      "caption": "",
+      "file_size": 376007,
+      "duration": 10.122,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 101,
+      "file_unique_id": "AgADRwoAAmersEQ",
+      "caption": "",
+      "file_size": 10623921,
+      "duration": 0,
+      "width": 320,
+      "height": 320,
+      "retries": 0
+    },
+    {
+      "msg_id": 102,
+      "file_unique_id": "AgADSAoAAmersEQ",
+      "caption": "",
+      "file_size": 4795124,
+      "duration": 14.092,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 103,
+      "file_unique_id": "AgADSQoAAmersEQ",
+      "caption": "",
+      "file_size": 2419908,
+      "duration": 11.7,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 104,
+      "file_unique_id": "AgADTAoAAmersEQ",
+      "caption": "",
+      "file_size": 6567240,
+      "duration": 21.105,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 112,
+      "file_unique_id": "AgADXKoAApEV4Eg",
+      "caption": "",
+      "file_size": 2685614,
+      "duration": 17.389,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 114,
+      "file_unique_id": "AgADX6oAApEV4Eg",
+      "caption": "",
+      "file_size": 6033880,
+      "duration": 24.611,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 116,
+      "file_unique_id": "AgADYKoAApEV4Eg",
+      "caption": "",
+      "file_size": 2612540,
+      "duration": 11.283,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 118,
+      "file_unique_id": "AgADYaoAApEV4Eg",
+      "caption": "",
+      "file_size": 4037677,
+      "duration": 14.162,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 120,
+      "file_unique_id": "AgADYqoAApEV4Eg",
+      "caption": "",
+      "file_size": 4407725,
+      "duration": 21.848,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 122,
+      "file_unique_id": "AgADY6oAApEV4Eg",
+      "caption": "",
+      "file_size": 9989147,
+      "duration": 19.131,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 124,
+      "file_unique_id": "AgADZKoAApEV4Eg",
+      "caption": "",
+      "file_size": 13672002,
+      "duration": 23.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 126,
+      "file_unique_id": "AgADZaoAApEV4Eg",
+      "caption": "",
+      "file_size": 14586346,
+      "duration": 36.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 128,
+      "file_unique_id": "AgADZqoAApEV4Eg",
+      "caption": "",
+      "file_size": 8015014,
+      "duration": 22.451,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 130,
+      "file_unique_id": "AgADZ6oAApEV4Eg",
+      "caption": "",
+      "file_size": 8851500,
+      "duration": 19.595,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 132,
+      "file_unique_id": "AgADcKoAApEV4Eg",
+      "caption": "",
+      "file_size": 5573935,
+      "duration": 21.105,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 134,
+      "file_unique_id": "AgADcaoAApEV4Eg",
+      "caption": "",
+      "file_size": 15009287,
+      "duration": 30.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 136,
+      "file_unique_id": "AgADdaoAApEV4Eg",
+      "caption": "",
+      "file_size": 7740119,
+      "duration": 22.312,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 138,
+      "file_unique_id": "AgADdqoAApEV4Eg",
+      "caption": "",
+      "file_size": 21890824,
+      "duration": 52.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 140,
+      "file_unique_id": "AgADeKoAApEV4Eg",
+      "caption": "",
+      "file_size": 2956150,
+      "duration": 15.067,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 142,
+      "file_unique_id": "AgADeqoAApEV4Eg",
+      "caption": "",
+      "file_size": 9909440,
+      "duration": 39.866,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 144,
+      "file_unique_id": "AgADfKoAApEV4Eg",
+      "caption": "",
+      "file_size": 4098350,
+      "duration": 18.852,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 148,
+      "file_unique_id": "AgADfaoAApEV4Eg",
+      "caption": "",
+      "file_size": 6826303,
+      "duration": 30.509,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 150,
+      "file_unique_id": "AgADfqoAApEV4Eg",
+      "caption": "",
+      "file_size": 1574478,
+      "duration": 15.764,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 152,
+      "file_unique_id": "AgADf6oAApEV4Eg",
+      "caption": "",
+      "file_size": 12578811,
+      "duration": 16.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 154,
+      "file_unique_id": "AgADgKoAApEV4Eg",
+      "caption": "",
+      "file_size": 10200802,
+      "duration": 17.227,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 156,
+      "file_unique_id": "AgADgqoAApEV4Eg",
+      "caption": "",
+      "file_size": 4062159,
+      "duration": 29.371,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 158,
+      "file_unique_id": "AgADg6oAApEV4Eg",
+      "caption": "",
+      "file_size": 17321087,
+      "duration": 20.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 160,
+      "file_unique_id": "AgADhKoAApEV4Eg",
+      "caption": "",
+      "file_size": 16090068,
+      "duration": 22.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 162,
+      "file_unique_id": "AgADhaoAApEV4Eg",
+      "caption": "",
+      "file_size": 4708847,
+      "duration": 28.21,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 164,
+      "file_unique_id": "AgADhqoAApEV4Eg",
+      "caption": "",
+      "file_size": 3977818,
+      "duration": 19.944,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 166,
+      "file_unique_id": "AgADh6oAApEV4Eg",
+      "caption": "",
+      "file_size": 5215553,
+      "duration": 12.606,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 168,
+      "file_unique_id": "AgADiKoAApEV4Eg",
+      "caption": "",
+      "file_size": 8251305,
+      "duration": 20.872,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 170,
+      "file_unique_id": "AgADiaoAApEV4Eg",
+      "caption": "",
+      "file_size": 4284575,
+      "duration": 28.999,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 172,
+      "file_unique_id": "AgADiqoAApEV4Eg",
+      "caption": "",
+      "file_size": 3786693,
+      "duration": 25.261,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 174,
+      "file_unique_id": "AgADi6oAApEV4Eg",
+      "caption": "",
+      "file_size": 7128860,
+      "duration": 26.677,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 176,
+      "file_unique_id": "AgADjaoAApEV4Eg",
+      "caption": "",
+      "file_size": 5878449,
+      "duration": 18.388,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 178,
+      "file_unique_id": "AgADjqoAApEV4Eg",
+      "caption": "",
+      "file_size": 6390688,
+      "duration": 16.902,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 180,
+      "file_unique_id": "AgADj6oAApEV4Eg",
+      "caption": "",
+      "file_size": 3846184,
+      "duration": 15.857,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 182,
+      "file_unique_id": "AgADkKoAApEV4Eg",
+      "caption": "",
+      "file_size": 6288259,
+      "duration": 29.905,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 184,
+      "file_unique_id": "AgADkaoAApEV4Eg",
+      "caption": "",
+      "file_size": 3786097,
+      "duration": 17.505,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 186,
+      "file_unique_id": "AgADkqoAApEV4Eg",
+      "caption": "",
+      "file_size": 2734915,
+      "duration": 20.534,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 188,
+      "file_unique_id": "AgADk6oAApEV4Eg",
+      "caption": "",
+      "file_size": 3944238,
+      "duration": 18.458,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 190,
+      "file_unique_id": "AgADlKoAApEV4Eg",
+      "caption": "",
+      "file_size": 9189095,
+      "duration": 19.015,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 192,
+      "file_unique_id": "AgADlaoAApEV4Eg",
+      "caption": "",
+      "file_size": 7135373,
+      "duration": 21.034,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 194,
+      "file_unique_id": "AgADmKoAApEV4Eg",
+      "caption": "",
+      "file_size": 4671177,
+      "duration": 16.414,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 196,
+      "file_unique_id": "AgADnKoAApEV4Eg",
+      "caption": "",
+      "file_size": 6514097,
+      "duration": 20.338,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 198,
+      "file_unique_id": "AgADnaoAApEV4Eg",
+      "caption": "",
+      "file_size": 283184,
+      "duration": 11.538,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 200,
+      "file_unique_id": "AgADnqoAApEV4Eg",
+      "caption": "",
+      "file_size": 7192260,
+      "duration": 14.278,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 202,
+      "file_unique_id": "AgADn6oAApEV4Eg",
+      "caption": "",
+      "file_size": 5049629,
+      "duration": 16.066,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 204,
+      "file_unique_id": "AgADoKoAApEV4Eg",
+      "caption": "",
+      "file_size": 1166152,
+      "duration": 15.834,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 206,
+      "file_unique_id": "AgADoaoAApEV4Eg",
+      "caption": "",
+      "file_size": 1149244,
+      "duration": 20.454,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 208,
+      "file_unique_id": "AgADo6oAApEV4Eg",
+      "caption": "",
+      "file_size": 1714619,
+      "duration": 31.298,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 210,
+      "file_unique_id": "AgADQQcAAtfwbVA",
+      "caption": "",
+      "file_size": 2148452,
+      "duration": 15.255,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 212,
+      "file_unique_id": "AgADpAYAAidIFFM",
+      "caption": "",
+      "file_size": 5355498,
+      "duration": 21.569,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 215,
+      "file_unique_id": "AgADNKoAApEV4Eg",
+      "caption": "",
+      "file_size": 24541090,
+      "duration": 27.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 217,
+      "file_unique_id": "AgADNaoAApEV4Eg",
+      "caption": "",
+      "file_size": 1996886,
+      "duration": 15.462,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 219,
+      "file_unique_id": "AgADN6oAApEV4Eg",
+      "caption": "",
+      "file_size": 4389745,
+      "duration": 26.236,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 221,
+      "file_unique_id": "AgADOKoAApEV4Eg",
+      "caption": "",
+      "file_size": 5592828,
+      "duration": 18.249,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 223,
+      "file_unique_id": "AgADOaoAApEV4Eg",
+      "caption": "",
+      "file_size": 9956269,
+      "duration": 30.23,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 225,
+      "file_unique_id": "AgADOqoAApEV4Eg",
+      "caption": "",
+      "file_size": 9209922,
+      "duration": 29.58,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 227,
+      "file_unique_id": "AgADO6oAApEV4Eg",
+      "caption": "",
+      "file_size": 7097492,
+      "duration": 29.464,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 229,
+      "file_unique_id": "AgADPKoAApEV4Eg",
+      "caption": "",
+      "file_size": 13416232,
+      "duration": 37.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 231,
+      "file_unique_id": "AgADPaoAApEV4Eg",
+      "caption": "",
+      "file_size": 6290249,
+      "duration": 26.538,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 233,
+      "file_unique_id": "AgADPqoAApEV4Eg",
+      "caption": "",
+      "file_size": 6609645,
+      "duration": 21.894,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 235,
+      "file_unique_id": "AgADP6oAApEV4Eg",
+      "caption": "",
+      "file_size": 15567738,
+      "duration": 36.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 237,
+      "file_unique_id": "AgADQKoAApEV4Eg",
+      "caption": "",
+      "file_size": 12692263,
+      "duration": 30.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 239,
+      "file_unique_id": "AgADQqoAApEV4Eg",
+      "caption": "",
+      "file_size": 18758044,
+      "duration": 50.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 241,
+      "file_unique_id": "AgADQ6oAApEV4Eg",
+      "caption": "",
+      "file_size": 15234322,
+      "duration": 27.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 243,
+      "file_unique_id": "AgADRaoAApEV4Eg",
+      "caption": "",
+      "file_size": 9777724,
+      "duration": 14.208,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 245,
+      "file_unique_id": "AgADRqoAApEV4Eg",
+      "caption": "",
+      "file_size": 5780564,
+      "duration": 17.157,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 247,
+      "file_unique_id": "AgADR6oAApEV4Eg",
+      "caption": "",
+      "file_size": 6168607,
+      "duration": 12.536,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 249,
+      "file_unique_id": "AgADSKoAApEV4Eg",
+      "caption": "",
+      "file_size": 10460802,
+      "duration": 38.264,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 251,
+      "file_unique_id": "AgADSaoAApEV4Eg",
+      "caption": "",
+      "file_size": 7133872,
+      "duration": 18.899,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 253,
+      "file_unique_id": "AgADS6oAApEV4Eg",
+      "caption": "",
+      "file_size": 6287034,
+      "duration": 25.377,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 255,
+      "file_unique_id": "AgADTKoAApEV4Eg",
+      "caption": "",
+      "file_size": 8695074,
+      "duration": 19.177,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 257,
+      "file_unique_id": "AgADTqoAApEV4Eg",
+      "caption": "",
+      "file_size": 6085375,
+      "duration": 20.849,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 259,
+      "file_unique_id": "AgADT6oAApEV4Eg",
+      "caption": "",
+      "file_size": 10360653,
+      "duration": 25.772,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 261,
+      "file_unique_id": "AgADUKoAApEV4Eg",
+      "caption": "",
+      "file_size": 6456673,
+      "duration": 19.502,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 263,
+      "file_unique_id": "AgADUqoAApEV4Eg",
+      "caption": "",
+      "file_size": 5414778,
+      "duration": 27.49,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 265,
+      "file_unique_id": "AgADU6oAApEV4Eg",
+      "caption": "",
+      "file_size": 11044473,
+      "duration": 29.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 267,
+      "file_unique_id": "AgADVaoAApEV4Eg",
+      "caption": "",
+      "file_size": 17557113,
+      "duration": 25.0,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 269,
+      "file_unique_id": "AgADWqoAApEV4Eg",
+      "caption": "",
+      "file_size": 9411971,
+      "duration": 21.848,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 271,
+      "file_unique_id": "AgADW6oAApEV4Eg",
+      "caption": "",
+      "file_size": 7073943,
+      "duration": 25.238,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    }
+  ],
+  "uploaded_history": [
+    {
+      "msg_id": 9,
+      "file_unique_id": "AgADWCUAAq1xqFQ",
+      "video_id": "NNr96vFgTvk",
+      "title": "আল্লাহর স্মরণে মনের প্রশান্তি ✨ Mizanur Rahman Azhari #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-06 09:30 BST)",
+      "publish_at": "2026-12-06T03:30:00Z",
+      "uploaded_at": "2026-12-05T21:01:28.120964+06:00"
+    },
+    {
+      "msg_id": 10,
+      "file_unique_id": "AgAD0CcAAq1xoFQ",
+      "video_id": "500rUSvLxS4",
+      "title": "প্রকৃতির মাঝে সিজদাহ 🌿 Peaceful Prayer in Nature #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-06 05:00 BST)",
+      "publish_at": "2026-12-05T23:00:00Z",
+      "uploaded_at": "2026-12-06T04:01:43.548031+06:00"
+    },
+    {
+      "msg_id": 14,
+      "file_unique_id": "AgAD0CcAAq1xoFQ",
+      "video_id": "4BTEA01V1iQ",
+      "title": "প্রকৃতির মাঝে সিজদাহ 🌿 Peaceful Prayer in Nature #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-06 10:00 BST)",
+      "publish_at": "2026-12-06T04:00:00Z",
+      "uploaded_at": "2026-12-06T04:01:55.492250+06:00"
+    },
+    {
+      "msg_id": 16,
+      "file_unique_id": "AgADfCUAAq1xqFQ",
+      "video_id": "9XbzPXulWRw",
+      "title": "আল্লাহর ঘর কত সুন্দর 🕌✨ Beautiful Mosque View #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-06 13:00 BST)",
+      "publish_at": "2026-12-06T07:00:00Z",
+      "uploaded_at": "2026-12-06T04:03:42.732714+06:00"
+    },
+    {
+      "msg_id": 17,
+      "file_unique_id": "AgADfiUAAq1xqFQ",
+      "video_id": "Cmi-VsIlU-A",
+      "title": "প্রকৃতির মাঝে মন জুড়ানো দৃশ্য | Peaceful Islamic Vibes #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-06 17:00 BST)",
+      "publish_at": "2026-12-06T11:00:00Z",
+      "uploaded_at": "2026-12-06T04:04:34.194619+06:00"
+    },
+    {
+      "msg_id": 24,
+      "file_unique_id": "AgADkygAAq1xqFQ",
+      "sha256": "034882f92b06aba5b7c749fb1e46ab263d79250e42de6713a539400516166ed2",
+      "video_id": "dsKUc9AS6UQ",
+      "title": "বিনয়ী মানুষকে সবাই ভালোবাসે | Islamic Quotes & Dua in Bengali",
+      "is_short": false,
+      "status": "scheduled (2026-12-07 10:00 BST)",
+      "publish_at": "2026-12-07T04:00:00Z",
+      "uploaded_at": "2026-12-07T01:12:06.422526+06:00"
+    },
+    {
+      "msg_id": 25,
+      "file_unique_id": "AgADlCgAAq1xqFQ",
+      "sha256": "cf12f2f2ba69da9b45d0dc247e6091fd4dee2217b14fa10b884d7c3ce9dfc603",
+      "video_id": "rlARxrYSP-4",
+      "title": "Ghotar sobai amader jar ja lagbe ﾂ #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-07 14:00 BST)",
+      "publish_at": "2026-12-07T08:00:00Z",
+      "uploaded_at": "2026-12-07T01:13:23.337955+06:00"
+    },
+    {
+      "msg_id": 26,
+      "file_unique_id": "AgADlSgAAq1xqFQ",
+      "sha256": "3deff619332ea8a493380350214817219628ccb03b3a14c549caff48bd75be60",
+      "video_id": "ZHB-8X-jn-Y",
+      "title": "সকাল-সন্ধ্যায় এই দোয়াটি ৭ বার পড়ুন | Hasbiyallahu Dua #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-07 17:00 BST)",
+      "publish_at": "2026-12-07T11:00:00Z",
+      "uploaded_at": "2026-12-07T01:15:06.413510+06:00"
+    },
+    {
+      "msg_id": 27,
+      "file_unique_id": "AgADligAAq1xqFQ",
+      "sha256": "0eab1f9fbbd884e9074671dbdeaa77eaafbc2003723e838a933ac2d1792d883f",
+      "video_id": "rbuA_W9flU0",
+      "title": "Trust in Allah Alone | আল্লাহর ওপর ভরসা রাখুন #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-07 19:00 BST)",
+      "publish_at": "2026-12-07T13:00:00Z",
+      "uploaded_at": "2026-12-07T01:17:08.476393+06:00"
+    },
+    {
+      "msg_id": 28,
+      "file_unique_id": "AgADlygAAq1xqFQ",
+      "sha256": "cc80cdb6801770643d2417cc174081cd168e180c276f5d94fb7eaebedd6ff242",
+      "video_id": "j5fcG3QYB-o",
+      "title": "যে নারী জান্নাতে যাবে | স্বামী স্ত্রীর সম্পর্ক নিয়ে হাদিস #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-08 10:00 BST)",
+      "publish_at": "2026-12-08T04:00:00Z",
+      "uploaded_at": "2026-12-07T02:09:33.464763+06:00"
+    },
+    {
+      "msg_id": 29,
+      "file_unique_id": "AgADmCgAAq1xqFQ",
+      "sha256": "234d62a70b5846325160c7337f4d5d0cd1e1c003ec012417639f388159d05f1e",
+      "video_id": "z67ozDZx-rM",
+      "title": "আল্লাহর ওপর ভরসা রাখুন, টেনশন দূর হবে | Trust in Allah #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-08 14:00 BST)",
+      "publish_at": "2026-12-08T08:00:00Z",
+      "uploaded_at": "2026-12-07T02:18:22.019168+06:00"
+    },
+    {
+      "msg_id": 30,
+      "file_unique_id": "AgADmigAAq1xqFQ",
+      "sha256": "d6ce108549493c536294cd79a699d10fef193dcf69cd3f8ab842dd375496d43b",
+      "video_id": "Ge28BlBgqqs",
+      "title": "তাকদীর কীভাবে মানুষের জীবন বদলে দেয়? #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-08 17:00 BST)",
+      "publish_at": "2026-12-08T11:00:00Z",
+      "uploaded_at": "2026-12-07T18:05:48.863581+06:00"
+    },
+    {
+      "msg_id": 31,
+      "file_unique_id": "AgADmSgAAq1xqFQ",
+      "sha256": "7914ccacf5c7da80c0bbb70b20ecc0eb17fdcc15af7478b4b88a9037ee2aaf02",
+      "video_id": "ohvzD92CA2o",
+      "title": "আল্লাহর ওপর বিশ্বাস রাখুন 🖤 Faith In Allah #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-08 19:00 BST)",
+      "publish_at": "2026-12-08T13:00:00Z",
+      "uploaded_at": "2026-12-07T18:07:47.690189+06:00"
+    },
+    {
+      "msg_id": 32,
+      "file_unique_id": "AgADmygAAq1xqFQ",
+      "sha256": "7eac8be548f99129db433acee43d6b5ea49c0d74453edb29467194558c7aafed",
+      "video_id": "43hIXEBeLMg",
+      "title": "প্রত্যেক ফরজ সালাতের পর আয়াতুল কুরসী পড়ার ফযিলত #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 09:00 BST)",
+      "publish_at": "2026-12-09T03:00:00Z",
+      "uploaded_at": "2026-12-08T12:01:46.725977+06:00"
+    },
+    {
+      "msg_id": 33,
+      "file_unique_id": "AgADnCgAAq1xqFQ",
+      "sha256": "5905c14ca5f16b85b820dae267dd8fb73dfbcb5cbd2586db244ad64b8b34daad",
+      "video_id": "a30DicA6FO8",
+      "title": "ক্ষমা চাওয়ার বিশেষ দোয়া 🤲 Subhanak Allahumma #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 10:00 BST)",
+      "publish_at": "2026-12-09T04:00:00Z",
+      "uploaded_at": "2026-12-08T12:03:41.597047+06:00"
+    },
+    {
+      "msg_id": 34,
+      "file_unique_id": "AgADnSgAAq1xqFQ",
+      "sha256": "8579359fed763a7e1a07b7870d570a81b6afd08648b204cd22beefd2808738af",
+      "video_id": "1AWd8biUWmo",
+      "title": "তোমাকেই খুঁজছে দেশ! মুসলিম যুবকদের জাগরণ 💥 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 14:00 BST)",
+      "publish_at": "2026-12-09T08:00:00Z",
+      "uploaded_at": "2026-12-08T12:06:21.299824+06:00"
+    },
+    {
+      "msg_id": 35,
+      "file_unique_id": "AgADnigAAq1xqFQ",
+      "sha256": "ac79875226adbacc1dc6ccf0352509f201518b590ae62c672de950512e19cc45",
+      "video_id": "0wRVCmHu9PE",
+      "title": "জাহান্নামের আগুন থেকে বাঁচার সহজ উপায় #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 17:00 BST)",
+      "publish_at": "2026-12-09T11:00:00Z",
+      "uploaded_at": "2026-12-08T12:08:36.956962+06:00"
+    },
+    {
+      "msg_id": 36,
+      "file_unique_id": "AgADnygAAq1xqFQ",
+      "sha256": "9d4bc81c90f71c3e86718a43d366de03c148c237d5f4d7ae0cd5e0cbe6d318dd",
+      "video_id": "xRxYrVDBA2U",
+      "title": "Divine Blessings in 15 Seconds! #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-08 22:00 BST)",
+      "publish_at": "2026-12-08T16:00:00Z",
+      "uploaded_at": "2026-12-08T19:41:40.051399+06:00"
+    },
+    {
+      "msg_id": 37,
+      "file_unique_id": "AgADoCgAAq1xqFQ",
+      "sha256": "3ef54213cb2ea958506ab4c1e86adaf4aa67bdc1a24abbd8a36220a3840778d0",
+      "video_id": "3wzSMZ9x3es",
+      "title": "আল্লাহ সর্বদাই আমাদের দেখছেন 🌺 Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 13:00 BST)",
+      "publish_at": "2026-12-09T07:00:00Z",
+      "uploaded_at": "2026-12-09T09:26:53.578089+06:00"
+    },
+    {
+      "msg_id": 38,
+      "file_unique_id": "AgADoSgAAq1xqFQ",
+      "sha256": "444d5a6f8974fc180af0646e47be92dfb390d3c81eb5663e9dd7e060bbf56598",
+      "video_id": "-B9MrRxjm9I",
+      "title": "আল্লাহ্‌র পরিকল্পনার উপর বিশ্বাস রাখুন 🤲 Taqdeer Motivation #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-09 23:00 BST)",
+      "publish_at": "2026-12-09T17:00:00Z",
+      "uploaded_at": "2026-12-09T21:31:58.762114+06:00"
+    },
+    {
+      "msg_id": 39,
+      "file_unique_id": "AgADoigAAq1xqFQ",
+      "sha256": "74b4ade1b1a2dcfa6c283fb69332b69f93780fd03a8f853d25db582c254df46e",
+      "video_id": "8kU--f9YNmg",
+      "title": "হে আল্লাহ! আমাদের সকল গুনাহ ক্ষমা করে দিন 🤲 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-10 10:00 BST)",
+      "publish_at": "2026-12-10T04:00:00Z",
+      "uploaded_at": "2026-12-09T21:34:15.333709+06:00"
+    },
+    {
+      "msg_id": 40,
+      "file_unique_id": "AgADoygAAq1xqFQ",
+      "sha256": "e6929c1c572fe23e20d1715170950e1150bdbb1c4baedb55816b6490f7fc3130",
+      "video_id": "PdUIFh3dw_I",
+      "title": "যুবকদের জন্য আল্লাহর পথে চলার বিশেষ নসিহত 🤲 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-10 13:00 BST)",
+      "publish_at": "2026-12-10T07:00:00Z",
+      "uploaded_at": "2026-12-09T21:35:09.377256+06:00"
+    },
+    {
+      "msg_id": 41,
+      "file_unique_id": "AgADpCgAAq1xqFQ",
+      "sha256": "c70f6f0503f3f2c0c6e0cea4e2e6074e9f6644868200252d3c2b9ca66e0a31a7",
+      "video_id": "vnp_Y0yz31E",
+      "title": "কখন বুঝবেন আল্লাহ আপনাকে ভালোবাসেন? #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-10 17:00 BST)",
+      "publish_at": "2026-12-10T11:00:00Z",
+      "uploaded_at": "2026-12-09T21:36:09.504333+06:00"
+    },
+    {
+      "msg_id": 42,
+      "file_unique_id": "AgADpSgAAq1xqFQ",
+      "sha256": "dd2b5324591bb2a7fd075933cba3182173ab2edba03c3b02696a2fc1f10a1aec",
+      "video_id": "bRuJ1KiQ83U",
+      "title": "আল্লাহুম্মাগফিরলি বললে আল্লাহ কি বলেন? 🤲 | Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-10 23:00 BST)",
+      "publish_at": "2026-12-10T17:00:00Z",
+      "uploaded_at": "2026-12-09T21:38:14.627564+06:00"
+    },
+    {
+      "msg_id": 43,
+      "file_unique_id": "AgADTbgAAgiCsEg",
+      "sha256": "54ac1ddf13b7404f18de9efaf8ab8a6c23b12afe0f42f6200380383e9230ec1b",
+      "video_id": "v0o3JQzc62E",
+      "title": "আল্লাহর কাছে একফোঁটা চোখের পানির শক্তি 🤲 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-11 06:00 BST)",
+      "publish_at": "2026-12-11T00:00:00Z",
+      "uploaded_at": "2026-12-10T13:28:04.086396+06:00"
+    },
+    {
+      "msg_id": 44,
+      "file_unique_id": "AgADU7gAAgiCsEg",
+      "sha256": "6565cb401b30c72de7d9c555bec551c5bfa9fb875ec74842d55b4b60c133e6db",
+      "video_id": "xePVYjxRMlg",
+      "title": "রাসূলুল্লাহ (সাঃ) এর উম্মতের প্রতি অকৃত্রিম ভালোবাসা 🥺❤️ #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-11 10:00 BST)",
+      "publish_at": "2026-12-11T04:00:00Z",
+      "uploaded_at": "2026-12-10T13:28:41.752126+06:00"
+    },
+    {
+      "msg_id": 45,
+      "file_unique_id": "AgADVbgAAgiCsEg",
+      "sha256": "f2f2a016f0d49028607f24eb239211a212904fbc403e5c6a1908ad041adc919c",
+      "video_id": "fy-O6bBYqw8",
+      "title": "সুখী হওয়ার আসল উপায় 🌿 | Life Advice Bangla #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-11 13:00 BST)",
+      "publish_at": "2026-12-11T07:00:00Z",
+      "uploaded_at": "2026-12-10T13:29:17.328428+06:00"
+    },
+    {
+      "msg_id": 46,
+      "file_unique_id": "AgADWLgAAgiCsEg",
+      "sha256": "13235a845ac7ef4c3bb9e4bfb49356ff76cff45b968f21a5078d562881df045e",
+      "video_id": "wF9fhsTPsAM",
+      "title": "দালান ঘর বাড়ি সবই পড়ে রবে! 💔 Islamic Emotional Status #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-11 17:00 BST)",
+      "publish_at": "2026-12-11T11:00:00Z",
+      "uploaded_at": "2026-12-10T13:30:01.383225+06:00"
+    },
+    {
+      "msg_id": 47,
+      "file_unique_id": "AgADX7gAAgiCsEg",
+      "sha256": "72360710fbdade38fa8c9b25597156945860151a86b427354fb4500ceaf36be3",
+      "video_id": "rahxUUAwpvg",
+      "title": "বিশ্বের সব শক্তি মিলেও যা বদলাবে না 💔 | Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-11 20:00 BST)",
+      "publish_at": "2026-12-11T14:00:00Z",
+      "uploaded_at": "2026-12-11T15:00:03.632384+06:00"
+    },
+    {
+      "msg_id": 48,
+      "file_unique_id": "AgADYbgAAgiCsEg",
+      "sha256": "51698b313966b598261395c1d6fd7250436ab712dacb33f1b28e8a22c121e48d",
+      "video_id": "mvW0znDIfVk",
+      "title": "প্রতিদিন ১০ বার দরূদ পড়ার অলৌকিক ফজিলত 🤲 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-12 09:00 BST)",
+      "publish_at": "2026-12-12T03:00:00Z",
+      "uploaded_at": "2026-12-11T15:00:33.635709+06:00"
+    },
+    {
+      "msg_id": 49,
+      "file_unique_id": "AgADY7gAAgiCsEg",
+      "sha256": "1aa3f5e6ddc6faa413a2123637073e74faea83243988adbe459522543f715bab",
+      "video_id": "VjmgvPsrS6w",
+      "title": "মানুষকে কখনো সন্তুষ্ট করতে পারবেন না 💯 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-12 13:00 BST)",
+      "publish_at": "2026-12-12T07:00:00Z",
+      "uploaded_at": "2026-12-11T15:00:59.894541+06:00"
+    },
+    {
+      "msg_id": 50,
+      "file_unique_id": "AgADabgAAgiCsEg",
+      "sha256": "5bc02f62ea06c526d32fcd74f5dd6da9fbe793dc77b450b054c88e91d326bb60",
+      "video_id": "acuokT75g3E",
+      "title": "কষ্টের পরেই আসবে স্বস্তি 🤲 Islamic Motivation #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-12 14:00 BST)",
+      "publish_at": "2026-12-12T08:00:00Z",
+      "uploaded_at": "2026-12-11T15:02:54.877320+06:00"
+    },
+    {
+      "msg_id": 51,
+      "file_unique_id": "AgADbrgAAgiCsEg",
+      "sha256": "5104fb0d24ba425d94d37ae6cdb1dbace46aa622f5647c23307c3b287a576c39",
+      "video_id": "t4JI8bE-cyo",
+      "title": "দুনিয়ার পেছনে ছুটবেন না! 🤲 Islamic Motivation #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-12 20:00 BST)",
+      "publish_at": "2026-12-12T14:00:00Z",
+      "uploaded_at": "2026-12-11T15:03:23.802370+06:00"
+    },
+    {
+      "msg_id": 53,
+      "file_unique_id": "AgADdLgAAgiCsEg",
+      "sha256": "f2b25721503c3c14428eb47c06f64b64a4c1d1529013d221c00218a8ac409068",
+      "video_id": "LLJZFW5YPe4",
+      "title": "কখনো হতাশ হবেন না | Never Lose Hope in Allah #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-13 11:00 BST)",
+      "publish_at": "2026-12-13T05:00:00Z",
+      "uploaded_at": "2026-12-12T17:09:11.766164+06:00"
+    },
+    {
+      "msg_id": 52,
+      "file_unique_id": "AgADcrgAAgiCsEg",
+      "sha256": "77d0692f90cc61fab56b038558958c871f3c11bd3e9ab90aee16a04c2fda2d78",
+      "video_id": "wvRvvGDJlnU",
+      "title": "जीवन इतना आसान नहीं... | Deep Islamic Motivation #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-13 13:00 BST)",
+      "publish_at": "2026-12-13T07:00:00Z",
+      "uploaded_at": "2026-12-12T17:09:24.458209+06:00"
+    },
+    {
+      "msg_id": 54,
+      "file_unique_id": "AgADergAAgiCsEg",
+      "sha256": "105f58804caf99cb5fa0039832439ab95af1129efa91d9c25ccceb5f93e24162",
+      "video_id": "XdZiDi-u4jU",
+      "title": "কখনো অহংকার করে চলো না 🥺 | Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-13 14:00 BST)",
+      "publish_at": "2026-12-13T08:00:00Z",
+      "uploaded_at": "2026-12-12T17:10:06.362547+06:00"
+    },
+    {
+      "msg_id": 55,
+      "file_unique_id": "AgADfrgAAgiCsEg",
+      "sha256": "214f71076897bc6e5da88c98f1b96cfc59cc1dbb2e3d1d7b0163658bf61616ba",
+      "video_id": "5NOFQsuoWVs",
+      "title": "আমরা জান্নাতে যেতে চাই! 🥺 Emotional Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-13 17:00 BST)",
+      "publish_at": "2026-12-13T11:00:00Z",
+      "uploaded_at": "2026-12-12T17:10:56.437195+06:00"
+    },
+    {
+      "msg_id": 56,
+      "file_unique_id": "AgADg7gAAgiCsEg",
+      "sha256": "75734a87264026954f37879e5765bbe13ca3f3879e39121ae630d8a5b1372086",
+      "video_id": "9lsyfbGKcGY",
+      "title": "জীবনের আসল উদ্দেশ্য কী? জান্নাত পেতে যা করা জরুরি | #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-13 23:00 BST)",
+      "publish_at": "2026-12-13T17:00:00Z",
+      "uploaded_at": "2026-12-13T13:24:47.688092+06:00"
+    },
+    {
+      "msg_id": 57,
+      "file_unique_id": "AgADjrgAAgiCsEg",
+      "sha256": "85eda0567aea22499ce635111e1b25abbbe5109f14cc100a02466ea3132c541e",
+      "video_id": "rCTy5aJgmDI",
+      "title": "নিজের ইচ্ছেমতো চললে কী পরিণতি হয়? Surah Al-A'raf #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-14 11:00 BST)",
+      "publish_at": "2026-12-14T05:00:00Z",
+      "uploaded_at": "2026-12-13T13:26:18.869340+06:00"
+    },
+    {
+      "msg_id": 58,
+      "file_unique_id": "AgADj7gAAgiCsEg",
+      "sha256": "e6747d1e763022347acf33d97885e80bec197bcd81d4f8c86c3589784a567e22",
+      "video_id": "1bp9rShdrBw",
+      "title": "আল্লাহর পরিকল্পনা আপনার স্বপ্নের চেয়েও সেরা 🕊️ #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-14 13:00 BST)",
+      "publish_at": "2026-12-14T07:00:00Z",
+      "uploaded_at": "2026-12-13T13:27:29.227244+06:00"
+    },
+    {
+      "msg_id": 59,
+      "file_unique_id": "AgADlLgAAgiCsEg",
+      "sha256": "b032f0ca2bbc79c31c29259b80f8eaee55cdd45010414bb25e34715adc6bfa7c",
+      "video_id": "AJmwDncEiIg",
+      "title": "ভালো থাকার আসল উপায় ❤️ | Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-14 17:00 BST)",
+      "publish_at": "2026-12-14T11:00:00Z",
+      "uploaded_at": "2026-12-13T13:28:04.190431+06:00"
+    },
+    {
+      "msg_id": 60,
+      "file_unique_id": "AgADlbgAAgiCsEg",
+      "sha256": "4f1c1d53cb1038f21099a80a4abbb805eda4443ba2f154206b4d6be4bad706cc",
+      "video_id": "htK4OQ92Dl4",
+      "title": "ক্ষমা চাওয়ার সেরা দোয়া | Astaghfirullah Wa Atubu Ilaih #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-14 23:00 BST)",
+      "publish_at": "2026-12-14T17:00:00Z",
+      "uploaded_at": "2026-12-13T13:28:48.541785+06:00"
+    },
+    {
+      "msg_id": 61,
+      "file_unique_id": "AgADJAoAAmersEQ",
+      "sha256": "d3ada9932de92e00784f0ec23e437a6183b27320617219663e26d2b3c5a7b591",
+      "video_id": "7ei5SkpPbow",
+      "title": "চিন্তা করো না, নিশ্চয়ই আল্লাহ সাথে আছেন | La Tahzan #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-15 07:00 BST)",
+      "publish_at": "2026-12-15T01:00:00Z",
+      "uploaded_at": "2026-12-14T13:30:04.398240+06:00"
+    },
+    {
+      "msg_id": 62,
+      "file_unique_id": "AgAD3QgAAhAiqUQ",
+      "sha256": "137fe40ab6d67cc0bd8a06d97e95f19d89901300361d5aa8b2c2d5996dff6e8c",
+      "video_id": "m7m4J7YyWwk",
+      "title": "তাকদীরের অলৌকিক লিখন ও জান্নাত | Islamic Hadith #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-15 13:00 BST)",
+      "publish_at": "2026-12-15T07:00:00Z",
+      "uploaded_at": "2026-12-14T13:31:09.432350+06:00"
+    },
+    {
+      "msg_id": 63,
+      "file_unique_id": "AgAD3ggAAhAiqUQ",
+      "sha256": "260158e294da76ae0c2303487df065b55d47735bdb006739bff0f94070c1de47",
+      "video_id": "IZO3_N1MSr8",
+      "title": "আল্লাহর উপর ভরসা রাখুন, সব টেনশন দূর হবে 🤲 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-15 17:00 BST)",
+      "publish_at": "2026-12-15T11:00:00Z",
+      "uploaded_at": "2026-12-14T13:31:48.617895+06:00"
+    },
+    {
+      "msg_id": 64,
+      "file_unique_id": "AgAD3wgAAhAiqUQ",
+      "sha256": "294c3eff0dd687065503e0413e5057a1ddc61bea5e62268f0203536062b65f99",
+      "video_id": "B18dM7JpBjE",
+      "title": "স্বামী খুশি থাকলে স্ত্রী জান্নাতি 🤲 Islamic Hadith #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-15 23:00 BST)",
+      "publish_at": "2026-12-15T17:00:00Z",
+      "uploaded_at": "2026-12-14T13:32:12.660773+06:00"
+    },
+    {
+      "msg_id": 65,
+      "file_unique_id": "AgAD4AgAAhAiqUQ",
+      "sha256": "cd6491e4c5f6bd8500288448a9abd6fdd4936812bde1bfaf24c4f70ac83cd3ed",
+      "video_id": "51agAIDCNGc",
+      "title": "সকালে ও সন্ধ্যায় ৭ বার এই দোয়াটি পড়ুন 🤲 Hasbi Allahu #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 07:00 BST)",
+      "publish_at": "2026-12-16T01:00:00Z",
+      "uploaded_at": "2026-12-15T17:51:59.665967+06:00"
+    },
+    {
+      "msg_id": 66,
+      "file_unique_id": "AgAD4QgAAhAiqUQ",
+      "sha256": "9c5763de45f8147a3a4323b874ba6edde8b0da10cd0a02f78c4df3204d47c745",
+      "video_id": "xry2evSnYcE",
+      "title": "কঠিন সময়ে মহান আল্লাহকে স্মরণ করুন 🤲 | Heart Touching Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 13:00 BST)",
+      "publish_at": "2026-12-16T07:00:00Z",
+      "uploaded_at": "2026-12-15T17:54:14.939303+06:00"
+    },
+    {
+      "msg_id": 67,
+      "file_unique_id": "AgAD4ggAAhAiqUQ",
+      "sha256": "3efd86dc0e06d0d5981adf6b3b2b7e6de3dddd0caaeebda3df37e91f99eda3b7",
+      "video_id": "BPeU-FOlzAc",
+      "title": "আল্লাহ্‌র কাছে যা চাওয়ার চেয়ে নিন 🤲 Aesthetic Islamic Quote #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 17:00 BST)",
+      "publish_at": "2026-12-16T11:00:00Z",
+      "uploaded_at": "2026-12-15T17:56:31.773063+06:00"
+    },
+    {
+      "msg_id": 69,
+      "file_unique_id": "AgADJgoAAmersEQ",
+      "sha256": "3f2bc5089a7fba14588e51bacb45b79c256eab5d953305dd919ae8f03c0eb460",
+      "video_id": "btZHOBZopzk",
+      "title": "আল্লাহ যা কপালে রেখেছেন তা হবেই ❤️ | Trust in Allah #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 23:00 BST)",
+      "publish_at": "2026-12-16T17:00:00Z",
+      "uploaded_at": "2026-12-15T17:57:32.566729+06:00"
+    },
+    {
+      "msg_id": 70,
+      "file_unique_id": "AgADJwoAAmersEQ",
+      "sha256": "0f1745cef2947716488919573bc468e8711dbcd2709deb50a008705ec86945e2",
+      "video_id": "QyoLfVOhqGE",
+      "title": "আপনার প্রথম কাজ কি? মন শান্ত করার জিকির #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 15:00 BST)",
+      "publish_at": "2026-12-16T09:00:00Z",
+      "uploaded_at": "2026-12-16T11:37:51.773861+06:00"
+    },
+    {
+      "msg_id": 71,
+      "file_unique_id": "AgADKQoAAmersEQ",
+      "sha256": "306f38ca07127019f1a54e3a34062aeebe7eacf14c8f10faa705dc944e61767e",
+      "video_id": "hwZ4sXERbiI",
+      "title": "Beautiful Mosque View and Peaceful Islamic Vibes #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 11:00 BST)",
+      "publish_at": "2026-12-17T05:00:00Z",
+      "uploaded_at": "2026-12-16T14:28:20.899562+06:00"
+    },
+    {
+      "msg_id": 72,
+      "file_unique_id": "AgADKgoAAmersEQ",
+      "sha256": "2bb44bbf8a36a56b6234751b4916240262aa4f95500c72e7bae89101fe8e8e73",
+      "video_id": "VVBQUzbDksk",
+      "title": "মনে মনে আল্লাহকে ডাকলে কী হয়? 🕊️ Islamic Short Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 15:00 BST)",
+      "publish_at": "2026-12-17T09:00:00Z",
+      "uploaded_at": "2026-12-16T14:28:54.300569+06:00"
+    },
+    {
+      "msg_id": 73,
+      "file_unique_id": "AgADLAoAAmersEQ",
+      "sha256": "4baa455870b32d85090aabd5d23e9d0a8dc46f47d6e20e080a4cae70563e9f6a",
+      "video_id": "NPoJ_PVP47g",
+      "title": "এই দুনিয়ার জীবন চিরস্থায়ী নয় | Islamic Reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 17:00 BST)",
+      "publish_at": "2026-12-17T11:00:00Z",
+      "uploaded_at": "2026-12-16T14:29:36.392525+06:00"
+    },
+    {
+      "msg_id": 74,
+      "file_unique_id": "AgADLQoAAmersEQ",
+      "sha256": "dd15152ea27c2d0b3c3bd2e9fc224ac7008d262bed91db112b4587d215fa4a56",
+      "video_id": "uvChz3xnToA",
+      "title": "বিপদে ধৈর্য ধারণের সেরা দোয়া | Islamic Dua For Patience #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 23:00 BST)",
+      "publish_at": "2026-12-17T17:00:00Z",
+      "uploaded_at": "2026-12-16T14:31:13.351028+06:00"
+    },
+    {
+      "msg_id": 76,
+      "file_unique_id": "AgADLgoAAmersEQ",
+      "sha256": "7d48b88b564690d9928b84b6d67b30dcdb2f963d6e0bf70fd779f94a147b4fc7",
+      "video_id": "X8rLt7BIH98",
+      "title": "মা বাবার জন্য সর্বশ্রেষ্ঠ দোয়া | Surah Ibrahim Ayah 41 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 21:00 BST)",
+      "publish_at": "2026-12-17T15:00:00Z",
+      "uploaded_at": "2026-12-17T14:52:43.168123+06:00"
+    },
+    {
+      "msg_id": 77,
+      "file_unique_id": "AgADLwoAAmersEQ",
+      "sha256": "3f2509887d7560366e0c0f52c50112b99184ec478ef0afec4a34f9a6cf180779",
+      "video_id": "9IbyKewXfOw",
+      "title": "আস্তাগফিরুল্লাহ ওয়াাতুবু ইলাইহি | Astaghfirullah Dua #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 11:00 BST)",
+      "publish_at": "2026-12-18T05:00:00Z",
+      "uploaded_at": "2026-12-17T14:55:36.134400+06:00"
+    },
+    {
+      "msg_id": 78,
+      "file_unique_id": "AgADMAoAAmersEQ",
+      "sha256": "3ad1ebc965ba1123e5bd415e95acd731c6aea3738a10342332890af15222897e",
+      "video_id": "YzZvcS41DLw",
+      "title": "কুল্লু নাফসিন জাইকাতুল মাউত | Islamic Status #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 17:00 BST)",
+      "publish_at": "2026-12-18T11:00:00Z",
+      "uploaded_at": "2026-12-17T14:58:00.256550+06:00"
+    },
+    {
+      "msg_id": 79,
+      "file_unique_id": "AgADMQoAAmersEQ",
+      "sha256": "c13ce8effdc8cffa00793d0d82c82a340dd4f9506677550ef8c917ca1b2fc52a",
+      "video_id": "SYBrjOa4jM8",
+      "title": "নিশ্চয়ই আমি আমার রবের দিকে যাচ্ছি #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 21:00 BST)",
+      "publish_at": "2026-12-18T15:00:00Z",
+      "uploaded_at": "2026-12-17T14:58:34.031447+06:00"
+    },
+    {
+      "msg_id": 80,
+      "file_unique_id": "AgADMgoAAmersEQ",
+      "sha256": "9a8360a817da13cf1390dec9272d6457b88e7d2c1b110ef9593ba7767c77ccb3",
+      "video_id": "v9_k6aHhklw",
+      "title": "নামাজ কখনও ছাড়বেন না 🤲 | Namaz Status #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 23:00 BST)",
+      "publish_at": "2026-12-18T17:00:00Z",
+      "uploaded_at": "2026-12-17T15:01:00.806886+06:00"
+    },
+    {
+      "msg_id": 81,
+      "file_unique_id": "AgADMwoAAmersEQ",
+      "sha256": "d3e8c3eb7ba8e9584baf526fcd3bc2c1c09e2ecb536827d6805617f244555c06",
+      "video_id": "gFkBOD3XgcY",
+      "title": "সহজ হিসাবের শক্তিশালী দোয়া | Allahumma Hasibni Hisaban Yasira #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 08:00 BST)",
+      "publish_at": "2026-12-19T02:00:00Z",
+      "uploaded_at": "2026-12-18T14:46:08.984608+06:00"
+    },
+    {
+      "msg_id": 82,
+      "file_unique_id": "AgADNAoAAmersEQ",
+      "sha256": "30a1e168043360365afb80044be3d3b89d6b1e488ab04deb9f431591cff21ab2",
+      "video_id": "qI88nTjyvWs",
+      "title": "ঘুমানোর আগে যে দোয়া পড়লে আল্লাহ হেফাজত করেন | Ghumanor Dua #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 11:00 BST)",
+      "publish_at": "2026-12-19T05:00:00Z",
+      "uploaded_at": "2026-12-18T14:47:58.505725+06:00"
+    },
+    {
+      "msg_id": 83,
+      "file_unique_id": "AgADNQoAAmersEQ",
+      "sha256": "95bc4c9e6863728a593e3b77699e2c64ac0aabaa421ca949bc8fe0faf66e9829",
+      "video_id": "5VT4zZA4-rI",
+      "title": "Astaghfirullah wa atubu ilaih beautiful reminder #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 17:00 BST)",
+      "publish_at": "2026-12-19T11:00:00Z",
+      "uploaded_at": "2026-12-18T14:51:18.205333+06:00"
+    },
+    {
+      "msg_id": 84,
+      "file_unique_id": "AgADNgoAAmersEQ",
+      "sha256": "8ecee8710223459eedcbfcd15b62bbfb7188470c90088303913aaf35cc5a4e45",
+      "video_id": "8F7-7vYVou0",
+      "title": "গ্রামের অপরূপ সূর্যাস্ত ও একাকী বটবৃক্ষ | Village Sunset Scenery #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 23:00 BST)",
+      "publish_at": "2026-12-19T17:00:00Z",
+      "uploaded_at": "2026-12-18T14:52:58.641014+06:00"
+    }
+  ],
+  "failed_queue": [],
+  "ai_cache": {
+    "AgADWCUAAq1xqFQ": {
+      "title": "আল্লাহর স্মরণে মনের প্রশান্তি ✨ Mizanur Rahman Azhari #Shorts",
+      "description": "প্রকৃতির অপরূপ সৌন্দর্যের মাঝে আল্লাহর জিকির ও স্মরণে খুঁজে নিন আত্মার আসল প্রশান্তি। মহান রবের সৃষ্টি আমাদের প্রতিনিয়ত তাঁর করুণা ও মহত্ত্বের কথা স্মরণ করিয়ে দেয়।\n\nFind true peace of mind and soul through the remembrance of Allah surrounded by the serenity of nature. Let your heart heal with faith and gratitude.\n\n#MizanurRahmanAzhari #IslamicShorts #PeaceOfMind #Dhikr #Nature #Shorts #IslamicReminder",
+      "tags": [
+        "mizanur rahman azhari",
+        "azhari shorts",
+        "islamic shorts",
+        "peace of mind islam",
+        "dhikr of allah",
+        "bangla islamic status",
+        "beautiful nasheed",
+        "islamic reminder bangla",
+        "nature islamic status",
+        "viral islamic video",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD0CcAAq1xoFQ": {
+      "title": "প্রকৃতির মাঝে সিজদাহ 🌿 Peaceful Prayer in Nature #Shorts",
+      "description": "Experience the ultimate tranquility of connecting with Allah in the lap of nature. A serene prayer mat set before a breathtaking mountain waterfall surrounded by deep green pine forests brings unmatched peace to the soul.\n\nপ্রকৃতির এই অপার সৌন্দর্যের মাঝে মহান আল্লাহর কুদরত অনুভব করুন। মন শান্ত করার মতো এমন সুন্দর দৃশ্য আপনার ঈমানকে সতেজ করে তুলবে।\n\nIf this peaceful moment touched your heart, please like, share, and subscribe to our channel for more soulful Islamic reflections.\n\n#IslamicShorts #PeacefulPrayer #SubhanAllah #NatureLovers #IslamicStatus #WaterfallNature #Shorts",
+      "tags": [
+        "islamic shorts",
+        "peaceful prayer",
+        "namaz in nature",
+        "subhanallah",
+        "beautiful waterfall",
+        "islamic status",
+        "relaxing nature",
+        "janamaz in forest",
+        "islamic reminder",
+        "bangla islamic shorts",
+        "calm islamic video",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADfCUAAq1xqFQ": {
+      "title": "আল্লাহর ঘর কত সুন্দর 🕌✨ Beautiful Mosque View #Shorts",
+      "description": "Experience the serene and peaceful beauty of this majestic mosque under a dramatic sky. A gentle reminder of faith, tranquility, and spiritual peace for your heart.\n\nএমন সুন্দর দৃশ্য দেখলে মন জুড়ে যায়। আল্লাহ তাআলা আমাদের সবাইকে দ্বীনের পথে থাকার তৌফিক দান করুন। আমিন।\n\n#IslamicShorts #MosqueView #IslamicStatus #Peaceful #Allah #IslamicVideo #Shorts",
+      "tags": [
+        "Mosque status",
+        "Islamic shorts",
+        "Beautiful mosque video",
+        "Islamic aesthetic",
+        "Allah status",
+        "Peaceful mosque view",
+        "Islamic video Bengali",
+        "Mosque minaret",
+        "Spiritual status",
+        "Shorts"
+      ],
+      "is_short": true
+    },
+    "AgADfiUAAq1xqFQ": {
+      "title": "প্রকৃতির মাঝে মন জুড়ানো দৃশ্য | Peaceful Islamic Vibes #Shorts",
+      "description": "পাহাড়ি নদীর স্বচ্ছ প্রবাহ এবং অপূর্ব প্রকৃতির মাঝে আল্লাহর অপরূপ সৃষ্টির এক অনন্য দৃশ্য। এই শান্ত ও স্নিগ্ধ পরিবেশ হৃদয়কে প্রশান্তি দেয় এবং মহান স্রষ্টার কথা স্মরণ করিয়ে দেয়।\n\nExperience the ultimate tranquility in the lap of nature. Take a pause, reflect on the beauty of Allah's creations, and let your heart find true peace.\n\n#IslamicShorts #SubhanAllah #PeacefulVibes #NatureLover #IslamicStatus #ViralShorts #Shorts",
+      "tags": [
+        "islamic shorts",
+        "bangla islamic video",
+        "subhanallah",
+        "peaceful nature",
+        "heart touching",
+        "nature reflection",
+        "allah creation",
+        "islamic status",
+        "wudu in nature",
+        "viral shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADkygAAq1xqFQ": {
+      "title": "বিনয়ী মানুষকে সবাই ভালোবাসે | Islamic Quotes & Dua in Bengali",
+      "description": "জীবনের শান্তি ও আল্লাহর সন্তুষ্টি লাভের জন্য বিনয়ী হওয়ার কোনো বিকল্প নেই। অহংকার ত্যাগ করে কীভাবে একজন বিনয়ী ও ভালো মানুষ হওয়া যায়, তা নিয়ে আজকের এই সুন্দর ইসলামিক বার্তা।\n\nListen to this heartfelt Islamic reflection in Bengali focusing on humility, avoiding arrogance, and seeking Allah's blessings in daily life. May this video bring peace to your heart.\n\n#IslamicQuotes #BanglaIslamicVideo #HumilityInIslam #Dua #PeaceOfMind #IslamicReminders #BengaliQuotes",
+      "tags": [
+        "Islamic quotes bangla",
+        "binoy manus",
+        "islamic reminder bangla",
+        "ahongkar",
+        "peaceful islamic video",
+        "bangla dua",
+        "islamic status",
+        "humility in islam",
+        "bengali motivation",
+        "allah blessings"
+      ],
+      "is_short": false
+    },
+    "AgADlCgAAq1xqFQ": {
+      "title": "Ghotar sobai amader jar ja lagbe ﾂ #Shorts",
+      "description": "Welcome to Viral Insights! Discover deep thoughts, emotional quotes, and relatable life perspectives in our latest YouTube Short.\n\nLike, comment, and subscribe for more inspiring content daily!\n\n#shorts #bengaliquotes #emotionalstatus #viralshorts #trending #foryou #thoughtoftheday",
+      "tags": [
+        "bengali shorts",
+        "emotional quotes",
+        "viral shorts",
+        "trending status",
+        "bangla status",
+        "deep thoughts",
+        "relatable quotes",
+        "youtube shorts",
+        "life quotes",
+        "viral insights",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADlSgAAq1xqFQ": {
+      "title": "সকাল-সন্ধ্যায় এই দোয়াটি ৭ বার পড়ুন | Hasbiyallahu Dua #Shorts",
+      "description": "হযরত আবু দারদা (রা.) থেকে বর্ণিত, যে ব্যক্তি সকাল ও সন্ধ্যায় সাতবার বলবে— 'হাসবিয়াল্লাহু লা ইলাহা ইল্লা হুয়া, আলাইহি তাওয়াক্কালতু ওয়া হুয়া রব্বুল আরশিল আজিম', আল্লাহ তাআলা তার দুনিয়া ও আখেরাতের যাবতীয় চিন্তা ও প্রয়োজনের জন্য যথেষ্ট হয়ে যাবেন।\n\nআল্লাহর ওপর পূর্ণ ভরসা রাখুন এবং প্রতিদিন নিয়মিত এই শক্তিশালী দোয়াটি পাঠ করার অভ্যাস করুন। ভিডিওটি ভালো লাগলে লাইক দিন এবং সবার সাথে শেয়ার করে সদকায়ে জারিয়ার অংশীদার হোন।\n\n#IslamicShorts #Hasbiyallahu #Dua #IslamicReminder #BanglaWaz #ViralShorts #Sunnah\n\n#Shorts",
+      "tags": [
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADligAAq1xqFQ": {
+      "title": "Trust in Allah Alone | আল্লাহর ওপর ভরসা রাখুন #Shorts",
+      "description": "Keep your faith strong and trust in Allah's divine plan through every hardship and dark moment. He never abandons those who believe.\n\nআল্লাহর ওপর পূর্ণ বিশ্বাস রাখুন। বিপদের দিনে তিনিই একমাত্র ভরসা।\n\n#IslamicShorts #Allah #Faith #TrustInAllah #Shorts #IslamicReminder #Motivation",
+      "tags": [
+        "Islamic shorts",
+        "Trust in Allah",
+        "Allah is enough",
+        "Islamic status",
+        "Islamic motivation",
+        "Allah ke upar bharosa",
+        "Quran reminder",
+        "Shorts",
+        "Islamic video",
+        "Peaceful Quran"
+      ],
+      "is_short": true
+    },
+    "AgADlygAAq1xqFQ": {
+      "title": "যে নারী জান্নাতে যাবে | স্বামী স্ত্রীর সম্পর্ক নিয়ে হাদিস #Shorts",
+      "description": "হযরত মুহাম্মদ (সাঃ) এর গুরুত্বপূর্ণ একটি হাদিস: স্বামী খুশি থাকা অবস্থায় কোনো স্ত্রী মারা গেলে সে জান্নাতি। দাম্পত্য জীবনে ভালোবাসা ও পারস্পরিক সম্মান রক্ষা করা অত্যন্ত সাওয়াবের কাজ।\n\nইসলামে স্বামী-স্ত্রীর মধুর সম্পর্ক এবং আল্লাহর সন্তুষ্টি অর্জনের পথ সম্পর্কে জানুন। প্রতিটি মুসলিম পরিবারের জন্য এটি একটি অত্যন্ত মূল্যবান নসীহত।\n\nভিডিওটি ভালো লাগলে লাইক ও শেয়ার করে দ্বীনি দাওয়াত ছড়িয়ে দিন এবং চ্যানেলটি সাবস্ক্রাইব করুন।\n\n#IslamicShorts #BanglaHadith #Hadith #IslamicStatus #Makkah #Jannah #Shorts",
+      "tags": [
+        "bangla hadith",
+        "islamic shorts",
+        "swami stri hadith",
+        "jannati nari",
+        "bangla islamic status",
+        "hadith bangla",
+        "makkah sharif",
+        "islamic reminder",
+        "bangla waz shorts",
+        "sunnah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADmCgAAq1xqFQ": {
+      "title": "আল্লাহর ওপর ভরসা রাখুন, টেনশন দূর হবে | Trust in Allah #Shorts",
+      "description": "জীবনের যেকোনো কঠিন পরিস্থিতিতে আল্লাহর ওপর ভরসা রাখুন। বিশ্বাস রাখুন যে আল্লাহ আপনার কষ্ট দূর করবেন এবং আপনার ওপর রহম করবেন। এই ছোট ইসলামিক শর্টস ভিডিওটি আপনার মনকে শান্ত করবে।\n\nFind peace in your heart by trusting Allah through difficult times. Keep faith and let go of your worries.\n\n#IslamicShorts #Allah #TrustInAllah #BanglaIslamicVideo #IslamicReminder #PeaceOfMind\n\n#Shorts",
+      "tags": [
+        "islamic shorts",
+        "allah",
+        "trust in allah",
+        "allah ke upar bharosa",
+        "islamic status",
+        "bangla islamic video",
+        "peace of mind",
+        "islamic reminder",
+        "quran quote",
+        "short",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADmigAAq1xqFQ": {
+      "title": "তাকদীর কীভাবে মানুষের জীবন বদলে দেয়? #Shorts",
+      "description": "আল্লাহ তাআলা আমাদের তাকদীরে যা লিখে রেখেছেন, তা অবশ্যই ঘটবে। মানুষের শেষ মুহূর্তের সৎ কাজ এবং আল্লাহ্‌র অশেষ রহমতে জান্নাত লাভের এক অপূর্ব সত্য এই ইসলামী বাণীতে তুলে ধরা হয়েছে।\n\nঈমান ও সৎ কাজের পথ অবলম্বন করে জীবনকে সুন্দর গড়ে তুলুন। ভিডিওটি ভালো লাগলে লাইক ও শেয়ার করে দ্বীনের প্রচারে অংশ নিন। আল্লাহ আমাদের সঠিক পথ দেখান, আমীন।\n\n#IslamicStatus #Taqdeer #Allah #IslamicMotivation #Jannah #BanglaWaz #Shorts",
+      "tags": [
+        "Islamic short video",
+        "Allah destiny",
+        "Taqdeer bangla",
+        "Islamic motivational status",
+        "Islamic quote bangla",
+        "Jannah motivation",
+        "Bangla waz short",
+        "Taqdirer kotha",
+        "Deeni status",
+        "Faith in Allah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADmSgAAq1xqFQ": {
+      "title": "আল্লাহর ওপর বিশ্বাস রাখুন 🖤 Faith In Allah #Shorts",
+      "description": "আল্লাহর ওপর পূর্ণ ভরসা রাখুন, কারণ তিনি যা কিছু করেন তা আমাদের ভালোর জন্যই করেন। জীবনের কঠিন পরিস্থিতিতেও ধৈর্য ধরুন এবং আল্লাহর জিকিরে মন শান্ত রাখুন।\n\nভিডিওটি ভালো লাগলে শেয়ার করে অন্যদের কাছে পৌঁছে দিন এবং ইসলামিক সুন্দর বার্তা পেতে চ্যানেলটি সাবস্ক্রাইব করে পাশে থাকুন।\n\n#IslamicStatus #Allah #Faith #IslamicShorts #Shorts #ViralShorts #BengaliIslamic #IslamicMotivation",
+      "tags": [
+        "islamic status",
+        "allah status",
+        "bengali islamic video",
+        "islamic shorts",
+        "faith in allah",
+        "bangla islamic status",
+        "islamic reminder",
+        "allah love",
+        "patience in islam",
+        "islamic quotes",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADmygAAq1xqFQ": {
+      "title": "প্রত্যেক ফরজ সালাতের পর আয়াতুল কুরসী পড়ার ফযিলত #Shorts",
+      "description": "প্রত্যেক ফরজ সালাতের পর আয়াতুল কুরসী তিলাওয়াত করার ফজিলত অপরিসীম। রাসুলুল্লাহ (সা.) বলেছেন, যে ব্যক্তি প্রতি ফরজ সালাতের পর আয়াতুল কুরসী পাঠ করবে, তার জান্নাতে প্রবেশের ক্ষেত্রে মৃত্যু ছাড়া আর কোনো বাধা থাকবে না।\n\nদৈনন্দিন জীবনে আমাদের সালাত আদায়ের পাশাপাশি আমল করার অভ্যাস গড়ে তোলা উচিত। ইসলামিক আমল ও মোটিভেশনাল ভিডিও পেতে আমাদের চ্যানেলটি সাবস্ক্রাইব করুন।\n\n#AyatulKursi #IslamicShorts #IslamicStatus #BanglaIslamic #Jannat #Shorts",
+      "tags": [
+        "ayatul kursi",
+        "ayatul kursi fazilat",
+        "faraj salat",
+        "islamic status",
+        "bangla islamic shorts",
+        "islamic motivational video",
+        "jannat",
+        "islamic reminder",
+        "namaz",
+        "dua",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADnCgAAq1xqFQ": {
+      "title": "ক্ষমা চাওয়ার বিশেষ দোয়া 🤲 Subhanak Allahumma #Shorts",
+      "description": "রাসুলুল্লাহ (সাঃ) রুকু ও সেজদায় এই বিশেষ দোয়াটি পাঠ করতেন: \"সুবহানাকাল্লাহুম্মা রাব্বানা ওয়া বিহামদিকা আল্লাহুম্মাগফিরলী\"।\n\nআল্লাহ তাআলার পবিত্রতা ঘোষণা এবং নিজের গুনাহের জন্য ক্ষমা প্রার্থনার ক্ষেত্রে এই দোয়াটি অত্যন্ত ফজিলতপূর্ণ। নিয়মিত নামাজে এই জিকির ও দোয়ার আমল বজায় রাখুন।\n\nপ্রতিদিনের সুন্দর সুন্দর ইসলামিক তথ্য, দোয়া ও স্ট্যাটাস পেতে আমাদের চ্যানেলটি সাবস্ক্রাইব করুন। আল্লাহ আমাদের সকলকে ক্ষমা করুন, আমিন।\n\n#IslamicStatus #Dua #Shorts #IslamicShorts #Allah #DuaForForgiveness #BengaliIslamic #IslamicReminder",
+      "tags": [
+        "subhanak allahumma rabbana",
+        "allahummaghfirli",
+        "islamic shorts",
+        "islamic status bangla",
+        "dua for forgiveness",
+        "ruku dua",
+        "sujood dua",
+        "ক্ষমা চাওয়ার দোয়া",
+        "ইসলামিক শর্টস",
+        "bangla islamic status",
+        "bengali dua",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADnSgAAq1xqFQ": {
+      "title": "তোমাকেই খুঁজছে দেশ! মুসলিম যুবকদের জাগরণ 💥 #Shorts",
+      "description": "এই শক্তিশালী বার্তাটি প্রতিটি মুসলিম যুবকের হৃদয়ে গভীর আলোড়ন সৃষ্টি করবে। সময় এসেছে নিজের দায়িত্ব অনুধাবন করার এবং ঈমানী চেতনায় বলীয়ান হয়ে সত্যের পথে এগিয়ে যাওয়ার।\n\nBangladesh needs its courageous youth. Stand firm, recognize your responsibilities, and be the positive change in society.\n\nভিডিওটি ভালো লাগলে লাইক ও শেয়ার করে সকলের মাঝে ছড়িয়ে দিন।\n\n#IslamicMotivation #MuslimYouth #Bangladesh #IslamicStatus #Shorts #ViralBengali #IslamicReminder",
+      "tags": [
+        "islamic motivation",
+        "muslim youth bangladesh",
+        "bengali islamic video",
+        "islamic status bangla",
+        "islamic reminder",
+        "bangladeshi muslim youth",
+        "youth awakening",
+        "islamic short video",
+        "bangla motivational status",
+        "imani varta",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADnigAAq1xqFQ": {
+      "title": "জাহান্নামের আগুন থেকে বাঁচার সহজ উপায় #Shorts",
+      "description": "আল্লাহ বলেছেন যে ব্যক্তি তাঁর ভয়ে এক ফোঁটা চোখের পানি ফেলবে, তার জন্য জাহান্নামের আগুন হারাম হয়ে যাবে। এই ভিডিওটি আপনার ঈমানকে আরও শক্তিশালী করবে।\n\nইসলামিক জীবনধারা এবং মহান আল্লাহ তাআলার বাণী সম্পর্কে আরও জানতে আমাদের সাথেই থাকুন। ভিডিওটি ভালো লাগলে শেয়ার করুন এবং সাবস্ক্রাইব করুন। আমীন।\n\n#IslamicStatus #Allah #IslamicShorts #BengaliIslamic #Faith #Jahannam #Muslim #Shorts",
+      "tags": [
+        "Islamic status",
+        "Bengali Islamic video",
+        "Allah",
+        "Islamic motivation",
+        "Muslim",
+        "Deen",
+        "Islamic message",
+        "Bengali shorts",
+        "Islamic quotes",
+        "Hadith",
+        "Faith",
+        "Taqwa",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADnygAAq1xqFQ": {
+      "title": "Divine Blessings in 15 Seconds! #Shorts",
+      "description": "Experience a burst of divine inspiration in just 15 seconds. This short clip captures the essence of faith and positivity.\nএই ১৫ সেকেন্ডের শোরট ভিডিওতে ঈশ্বরের আশীর্বাদ ও আত্মবিশ্বাসের মুহূর্ত উপভোগ করুন।\nPerfect for quick motivation during your day. Share the love and let the blessings flow!\n#faith #spiritual #Bengali #shorts #viral #inspiration",
+      "tags": [
+        "shorts",
+        "spiritual",
+        "faith",
+        "inspiration",
+        "Bengali",
+        "prayer",
+        "motivation",
+        "viral",
+        "short video",
+        "blessings"
+      ],
+      "is_short": true
+    },
+    "AgADoCgAAq1xqFQ": {
+      "title": "আল্লাহ সর্বদাই আমাদের দেখছেন 🌺 Islamic Reminder #Shorts",
+      "description": "জীবনের প্রতিটি পদক্ষেপে আল্লাহ তাআলাকে ভয় করা এবং তাঁর ওপর পূর্ণ বিশ্বাস রাখা প্রতিটি মুমিনের দায়িত্ব। আল্লাহ সুবহানাহু ওয়া তাআলা আমাদের সকল কাজ দেখছেন এবং তিনিই পারেন আমাদের বেহিসাব নেয়ামত দান করতে।\n\nসকল পরিস্থিতিতে ঈমান রক্ষা করে সুন্নাহ অনুযায়ী জীবনযাপন করার তাওফিক আল্লাহ আমাদের দান করুন। নিয়মিত এমন ইসলামিক রিলস ও রিমাইন্ডার পেতে চ্যানেলটি সাবস্ক্রাইব করে পাশে থাকুন।\n\n#IslamicShorts #Taqwa #AllahIsWatching #BanglaIslamicStatus #IslamicReminder #Shorts #FaithInAllah",
+      "tags": [
+        "Islamic status",
+        "Islamic short video",
+        "Allah is watching",
+        "Bangla Islamic status",
+        "Taqwa in Islam",
+        "Islamic reminder Bangla",
+        "Islamic motivational status",
+        "Allah fear status",
+        "Shorts",
+        "YouTube Shorts"
+      ],
+      "is_short": true
+    },
+    "AgADoSgAAq1xqFQ": {
+      "title": "আল্লাহ্‌র পরিকল্পনার উপর বিশ্বাস রাখুন 🤲 Taqdeer Motivation #Shorts",
+      "description": "আল্লাহ তাআলা আপনার এবং আমার তাকদীর আমাদের সৃষ্টির হাজার হাজার বছর আগেই লিখে রেখেছেন। তাই জীবনে যা কিছু ঘটুক না কেন—কখনোই বিভ্রান্ত বা হতাশ হবেন না। \n\nআল্লাহ্‌র ওপর পূর্ণ বিশ্বাস রাখুন এবং সঠিক পথে আমল করে যান। যাকে যে উদ্দেশ্যে সৃষ্টি করা হয়েছে, সে সেই পথেই সহজ সাফল্য লাভ করবে।\n\n#IslamicMotivation #Taqdeer #Allah #BengaliIslamic #IslamicStatus #Shorts #FaithInAllah",
+      "tags": [
+        "islamic motivation",
+        "taqdeer motivation",
+        "allah status",
+        "bengali islamic video",
+        "islamic shorts",
+        "allah over trust",
+        "islamic quotes bangla",
+        "islamic speech",
+        "faith in allah",
+        "bengali motivational shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADoigAAq1xqFQ": {
+      "title": "হে আল্লাহ! আমাদের সকল গুনাহ ক্ষমা করে দিন 🤲 #Shorts",
+      "description": "আমাদের জানা-অজানা, ছোট-বড়, প্রকাশ্য ও গোপন সকল গুনাহের জন্য মহান আল্লাহ তায়ালার দরবারে অনাবিল তওবা ও ক্ষমা প্রার্থনা। আল্লাহ সুবহানাহু ওয়া তায়ালা পরম দয়ালু ও ক্ষমাশীল।\n\nপ্রতিদিন নিয়মিত ইস্তিগফার পাঠ করুন এবং আল্লাহর দরবারে নিজেকে সঁপে দিন। মহান আল্লাহ আমাদের তওবা কবুল করুন এবং সঠিক পথে চলার তৌফিক দান করুন। আমীন।\n\n#IslamicShorts #Dua #Istighfar #Allah #GunahMaaf #BengaliIslamic #IslamicStatus #Shorts",
+      "tags": [
+        "allah",
+        "dua",
+        "istighfar",
+        "islamic status",
+        "islamic shorts",
+        "gunah maaf er dua",
+        "bengali islamic video",
+        "tawbah",
+        "islamic motivation",
+        "allah r kripa",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADoygAAq1xqFQ": {
+      "title": "যুবকদের জন্য আল্লাহর পথে চলার বিশেষ নসিহত 🤲 #Shorts",
+      "description": "যুব সমাজে আল্লাহ ও তাঁর রাসুল (সাঃ)-এর সুন্নাহ অনুসরণ করে জীবন গড়ার গুরুত্ব অপরিসীম। সালাত, তিলাওয়াত, যিকির ও ইলম অর্জনের মাধ্যমে নিজের ঈমানকে মজবুত করুন।\n\nপ্রতিদিনের জীবনকে সুন্দর ও হেদায়েতের আলোয় আলোকিত করতে নবীজি (সাঃ)-এর সুন্দর আদর্শ মেনে চলুন এবং নেক আমল বাড়িয়ে তুলুন।\n\n#IslamicShorts #BanglaWaz #Sunnah #IslamicReminder #Deen #Shorts #Allah #ViralIslamic",
+      "tags": [
+        "islamic shorts",
+        "bangla waz",
+        "islamic reminder",
+        "sunnah",
+        "namaz",
+        "quran tilawat",
+        "allah",
+        "deen",
+        "islamic status",
+        "bangla islamic video",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADpCgAAq1xqFQ": {
+      "title": "কখন বুঝবেন আল্লাহ আপনাকে ভালোবাসেন? #Shorts",
+      "description": "কখন বুঝবেন আল্লাহ তাআলা আপনাকে ভালোবাসেন? যখন আল্লাহর ইবাদত, রোজা পালন এবং হালাল কাজগুলো করা আপনার কাছে সহজ ও আনন্দদায়ক মনে হবে, তখন বুঝবেন এটি আল্লাহর বিশেষ রহমত ও ভালোবাসার চিহ্ন।\n\nএই সুন্দর ইসলামিক বার্তাটি আপনার অন্তরে প্রশান্তি আনবে। প্রতিদিন এমন অনুপ্রেরণামূলক ইসলামিক শর্টস এবং স্ট্যাটাস দেখতে চ্যানেলটি সাবস্ক্রাইব করে পাশে থাকুন।\n\n#IslamicStatus #AllahLove #BengaliIslamicShorts #Shorts #IslamicQuotes #IslamicMotivation #IslamicShorts",
+      "tags": [
+        "allah love",
+        "islamic status",
+        "bengali islamic shorts",
+        "islamic quotes",
+        "islamic motivation",
+        "allah apnake valobase",
+        "roza shorts",
+        "islamic status bangla",
+        "bengali islamic quotes",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADpSgAAq1xqFQ": {
+      "title": "আল্লাহুম্মাগফিরলি বললে আল্লাহ কি বলেন? 🤲 | Islamic Reminder #Shorts",
+      "description": "বান্দা যখন অনুতপ্ত হয়ে আল্লাহর কাছে ক্ষমা চেয়ে 'আল্লাহুম্মাগফিরলি' (হে আল্লাহ আমাকে ক্ষমা করুন) বলে, তখন পরম করুণাময় আল্লাহ তাআলা তার বান্দার তওবা কবুল করেন ও ক্ষমা করে দেন।\n\nপ্রতিদিন বেশি বেশি ইস্তিগফার পাঠ করুন এবং আল্লাহর রহমত লাভ করুন। ভিডিওটি ভালো লাগলে অবশ্যই শেয়ার করে দ্বীনের দাওয়াত ছড়িয়ে দিন।\n\n#IslamicStatus #Istighfar #Allah #IslamicReminders #BanglaIslamicStatus #Shorts #IslamicQuotes #Dua",
+      "tags": [
+        "islamic status",
+        "islamic reminder",
+        "bangla islamic video",
+        "istighfar",
+        "allahummaghfirli",
+        "islamic shorts",
+        "dua for forgiveness",
+        "bangla islamic status",
+        "allah status",
+        "quran status",
+        "islamic video bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADTbgAAgiCsEg": {
+      "title": "আল্লাহর কাছে একফোঁটা চোখের পানির শক্তি 🤲 #Shorts",
+      "description": "ক্ষমা করে দিতে মহান আল্লাহ তাআলা বড্ড ভালোবাসেন। বান্দা যখন অনুশোচনায় চোখের পানি ফেলে আল্লাহর কাছে ক্ষমা চায়, সেই পানির ফোঁটা মাটিতে পড়ার আগেই আল্লাহ তাকে ক্ষমা করে দেন।\n\nজীবনে যতই পাপ বা ভুল থাকুক না কেন, আল্লাহর অসীম রহমত থেকে কখনো নিরাশ হবেন না। বিনম্র চিত্তে তাঁর দরবারে কাঁদতে শিখুন, নিশ্চয়ই তিনি ক্ষমাশীল ও দয়ালু।\n\nপ্রতিদিন এমন সুন্দর ইসলামিক বাণী ও রিমাইন্ডার পেতে চ্যানেলটি সাবস্ক্রাইব করে সাথেই থাকুন।\n\n#IslamicShorts #AllahMercy #Tawbah #IslamicStatus #IslamicQuotes #Forgiveness #BengaliIslamic #Shorts",
+      "tags": [
+        "Islamic shorts",
+        "Allah mercy",
+        "Tawbah status",
+        "Islamic status bangla",
+        "Crying for Allah",
+        "Islamic quotes",
+        "Forgiveness in Islam",
+        "Islamic motivational status",
+        "Bangla Islamic shorts",
+        "Emotional Islamic reminder",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADU7gAAgiCsEg": {
+      "title": "রাসূলুল্লাহ (সাঃ) এর উম্মতের প্রতি অকৃত্রিম ভালোবাসা 🥺❤️ #Shorts",
+      "description": "আমাদের প্রিয় নবী হযরত মুহাম্মদ (সাঃ) যিনি নিজের উম্মতের নাজাত ও ক্ষমার জন্য রাতের অন্ধকারে অঝোরে কেঁদেছেন। উম্মতের প্রতি তাঁর এই ভালোবাসার ঋণ আমরা কখনো শোধ করতে পারব না।\n\nআসুন আমরা সবাই নবীজির সুন্নাহ মেনে চলি এবং তাঁর প্রতি বেশি বেশি দরূদ ও সালাম পাঠ করি। আল্লাহ আমাদের সকলকে প্রিয় নবীজির ভালোবাসা ও আন্তুরিকতা দান করুন, আমীন।\n\n#IslamicShorts #ProphetMuhammad #EmotionalIslamic #BanglaIslamicStatus #IslamicQuotes #Shorts",
+      "tags": [
+        "islamic shorts bangla",
+        "prophet muhammad",
+        "nobijir bhalobasha",
+        "emotional islamic status",
+        "islamic status bangla",
+        "allah",
+        "deen status",
+        "bangla islamic quote",
+        "islamic reminder",
+        "sunnah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADVbgAAgiCsEg": {
+      "title": "সুখী হওয়ার আসল উপায় 🌿 | Life Advice Bangla #Shorts",
+      "description": "মানুষের জীবনে সত্যিকারের সুখ ও সম্মান কীভাবে খুঁজে পাবেন? জীবনের কিছু মূল্যবান বাণী ও শিক্ষা নিয়ে তৈরি এই ভিডিওটি আপনার মনের ভেতরে নতুন আশা জাগিয়ে তুলবে।\n\nDiscover the true meaning of happiness and self-respect through these inspiring words. Take a moment to reflect on life's beauty and stay motivated every day.\n\n#BanglaMotivation #LifeAdvice #Shorts #BanglaQuotes #MotivationalStatus #IslamicQuote #MindsetShift",
+      "tags": [
+        "bangla motivation",
+        "life advice bangla",
+        "bangla quote status",
+        "sukhi hobar upay",
+        "motivational shorts",
+        "bangla emotional video",
+        "valuable life lessons",
+        "shorts bangla",
+        "islamic status bangla",
+        "moner kotha",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADWLgAAgiCsEg": {
+      "title": "দালান ঘর বাড়ি সবই পড়ে রবে! 💔 Islamic Emotional Status #Shorts",
+      "description": "দুনিয়ার এই ধন-দৌলত, আলিশান দালান-কোঠা কোনো কিছুই কবরে সাথে যাবে না। সব কিছু এই পৃথিবীতেই ফেলে রেখে একদিন খালি হাতে সবাইকে রবের কাছে ফিরে যেতে হবে।\n\nক্ষণস্থায়ী এই পার্থিব মোহে না পড়ে পরকালের জন্য পাথেয় সংগ্রহ করুন এবং সর্বদা আল্লাহর ওপর ভরসা রাখুন। ভিডিওটি ভালো লাগলে লাইক দিয়ে শেয়ার করুন এবং ইসলামিক ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।\n\n#IslamicStatus #IslamicShorts #BanglaIslamicStatus #AlAqsa #IslamicReminder #Shorts #EmotionalStatus",
+      "tags": [
+        "islamic status",
+        "bangla islamic status",
+        "masjid al aqsa",
+        "islamic reminder bangla",
+        "islamic quotes bangla",
+        "emotional islamic status",
+        "islamic short video",
+        "bangla waz short",
+        "viral islamic shorts",
+        "deen status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADX7gAAgiCsEg": {
+      "title": "বিশ্বের সব শক্তি মিলেও যা বদলাবে না 💔 | Islamic Reminder #Shorts",
+      "description": "দুনিয়ার সব ক্ষমতা আর শক্তি হাতের মুঠোয় আনলেও আল্লাহর নির্ধারিত তকদির কখনো পরিবর্তন করা যায় না। যা আপনার নসিবে লেখা আছে, তা কখনো আপনার হাতছাড়া হবে না। সর্বদা আল্লাহর উপর ভরসা রাখুন এবং জীবনের প্রতিটি মুহূর্তে তাঁর শুকরিয়া আদায় করুন।\n\nNo power in this world can change what Allah has written for you. Put your complete trust in Allah and find true peace in His decree.\n\n#IslamicShorts #AlAqsa #IslamicStatus #BanglaWaz #FaithInAllah #Shorts #Tawakkul #ViralShorts",
+      "tags": [
+        "islamic shorts",
+        "bangla islamic status",
+        "masjid al aqsa",
+        "dome of the rock",
+        "tawakkul in allah",
+        "islamic reminder bangla",
+        "emotional islamic status",
+        "palestine status",
+        "bangla motivational video",
+        "allah status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADYbgAAgiCsEg": {
+      "title": "প্রতিদিন ১০ বার দরূদ পড়ার অলৌকিক ফজিলত 🤲 #Shorts",
+      "description": "প্রতিদিন সকালে ১০ বার এবং সন্ধ্যায় ১০ বার দরূদ শরীফ পাঠ করার ফজিলত অপরিসীম। নিয়মিত এই আমলটি করলে মন থেকে যাবতীয় টেনশন ও দুশ্চিন্তা দূর হয় এবং আপনার নেকির পাল্লা ভারী হতে থাকে।\n\nকেয়ামতের অতি কঠিন দিনে প্রিয় নবী হযরত মুহাম্মদ (সাঃ) আপনার জন্য সুপারিশ করবেন ইনশাআল্লাহ। আসুন প্রতিদিন নিয়মিত দরূদ পাঠের মাধ্যমে নিজেদের জীবনকে বরকতময় করে তুলি।\n\n#DuroodSharif #IslamicShorts #BanglaIslamic #IslamicStatus #Durood #IslamicReminder #DailyAmal\n\n#Shorts",
+      "tags": [
+        "durood sharif",
+        "durood sharif fazilat",
+        "tension dur korar amol",
+        "bangla islamic shorts",
+        "islamic reminder",
+        "neki baranor amol",
+        "prophet muhammad shafaat",
+        "daily islamic amol",
+        "islamic status bangla",
+        "durood pak",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADY7gAAgiCsEg": {
+      "title": "মানুষকে কখনো সন্তুষ্ট করতে পারবেন না 💯 #Shorts",
+      "description": "আপনি কখনোই পৃথিবীর সমস্ত মানুষকে সন্তুষ্ট করতে পারবেন না। আপনি যতই ভালো করার চেষ্টা করুন না কেন, মানুষের অভিযোগ থেকেই যাবে। তাই মানুষের কথায় কান না দিয়ে সর্বদা মহান আল্লাহর ওপর ভরসা রাখুন।\n\nThis powerful Islamic motivational message reminds us that pleasing people is impossible. Focus on pleasing Allah and staying true to your faith, no matter what others say about you.\n\nIf this video touched your heart, please like, share, and subscribe for more daily spiritual inspiration and uplifting Bengali Islamic quotes.\n\n#IslamicQuotes #BengaliIslamicQuotes #MotivationalStatus #IslamicShorts #LifeLessons #Allah #Shorts",
+      "tags": [
+        "islamic motivational video",
+        "bengali islamic quotes",
+        "islamic status video",
+        "bengali status video",
+        "allah status",
+        "life lessons in bengali",
+        "islamic quotes",
+        "al aqsa status",
+        "emotional islamic quote",
+        "islamic whatsapp status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADabgAAgiCsEg": {
+      "title": "কষ্টের পরেই আসবে স্বস্তি 🤲 Islamic Motivation #Shorts",
+      "description": "এই দুনিয়ার দুঃখ-কষ্ট, বাধা-বিপত্তি কিংবা মানুষের নির্যাতন—কোনো কিছুই চিরস্থায়ী নয়। কঠিন সময়ে মনে শান্তি এনে দেয় একটিমাত্র উপলব্ধি: এই পার্থিব জীবন সাময়িক।\n\nআল্লাহ তাআলা পবিত্র কুরআনে ওয়াদা করেছেন, কষ্টের সাথেই রয়েছে স্বস্তি। তাই সব পরিস্থিতিতে সবর করুন এবং আল্লাহর ওপর অবিচল বিশ্বাস রাখুন। নিশ্চয়ই তিনি উত্তম পরিকল্পনাকারী।\n\nListen to this emotional and powerful Islamic motivational reminder about patience (Sabr), faith, and overcoming life's hardships.\n\n#IslamicMotivation #BanglaIslamicStatus #Sabr #IslamicShorts #Allah #BanglaWaz #IslamicReminder #Shorts",
+      "tags": [
+        "islamic motivation",
+        "bangla islamic status",
+        "sabr in islam",
+        "islamic reminder bangla",
+        "allah status bangla",
+        "fa inna ma al usri yusra",
+        "motivational islamic shorts",
+        "bangla islamic shorts",
+        "life is temporary islamic quote",
+        "emotional islamic status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADbrgAAgiCsEg": {
+      "title": "দুনিয়ার পেছনে ছুটবেন না! 🤲 Islamic Motivation #Shorts",
+      "description": "এই ক্ষণস্থায়ী দুনিয়ার পেছনে না ছুটে মহান আল্লাহ তায়ালার আনুগত্য করুন। যখন আপনি আল্লাহর সন্তুষ্টির জন্য কাজ করবেন, তখন দুনিয়াই আপনার পেছনে ছুটবে। প্রতিনিয়ত ঈমানি শক্তি বৃদ্ধি করতে এবং আত্মিক শান্তি পেতে সর্বদা আল্লাহর ওপর ভরসা রাখুন।\n\nA powerful Islamic reminder about the temporary nature of this world. Turn your heart towards Allah and seek true peace through faith and prayer.\n\n#IslamicShorts #IslamicReminder #BanglaIslamicStatus #Allah #FaithInAllah #Shorts #IslamicMotivation",
+      "tags": [
+        "islamic shorts",
+        "bangla islamic status",
+        "islamic reminder",
+        "allah status",
+        "dunya vs akhirah",
+        "islamic motivational speech",
+        "allah er upor bissas",
+        "bengali islamic video",
+        "short islamic status",
+        "tasbih status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADcrgAAgiCsEg": {
+      "title": "जीवन इतना आसान नहीं... | Deep Islamic Motivation #Shorts",
+      "description": "जीवन हमेशा आसान नहीं होता, लेकिन सब्र और दुआ से हर मुश्किल आसान हो जाती है। अल्लाह पर पूरा भरोसा (तवाक्कुल) रखें और हर हाल में शुक्रगुजार रहें।\n\nLife is not always easy, but with patience, dua, and complete trust in Allah (Tawakkul), every difficulty can be overcome. Stay strong and keep faith.\n\n#IslamicMotivation #Shorts #Tawakkul #Sabr #Dua #IslamicQuotes #LifeLessons #BengaliStatus",
+      "tags": [
+        "Islamic motivation",
+        "Sabr",
+        "Dua",
+        "Tawakkul",
+        "Islamic status",
+        "Bengali Islamic quote",
+        "Life is not easy",
+        "Shorts",
+        "Deen over Dunya",
+        "Faith in Allah"
+      ],
+      "is_short": true
+    },
+    "AgADdLgAAgiCsEg": {
+      "title": "কখনো হতাশ হবেন না | Never Lose Hope in Allah #Shorts",
+      "description": "জীবনে কোনো ভুল হয়ে গেলেও কখনো হতাশ হবেন না। শয়তানের ফাঁদে পা দিয়ে আশা হারাবেন না, কারণ ক্ষমাশীল আল্লাহ সর্বদা আপনার পাশে আছেন। সর্বদা আল্লাহর রহমতের ওপর ভরসা রাখুন।\n\nNo matter what mistakes you have made, never lose hope in Allah's mercy. Allah is always by your side, ready to forgive. Trust in Him and stay strong.\n\n#IslamicShorts #Allah #IslamicMotivation #BanglaWaz #NeverLoseHope #IslamicReminder #Shorts",
+      "tags": [
+        "Islamic shorts",
+        "Bangla islamic reminder",
+        "Islamic motivation",
+        "Kaaba status",
+        "Never lose hope",
+        "Allah is always with you",
+        "Islamic status bangla",
+        "Bangla waz short",
+        "Makkah",
+        "Islamic advice",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADergAAgiCsEg": {
+      "title": "কখনো অহংকার করে চলো না 🥺 | Islamic Reminder #Shorts",
+      "description": "পবিত্র কুরআনে আল্লাহ তাআলা অহংকার প্রদর্শনকারীকে পছন্দ করেন না বলে সতর্ক করেছেন। অহংকার পতনের মূল, তাই জীবনে সর্বদা বিনয়ী ও নম্র থাকুন।\n\nআল্লাহর সন্তুষ্টি অর্জনে নিজের অন্তর থেকে সকল প্রকার অহংকার দূর করুন। আজকের এই ছোট ইসলামিক বার্তাটি আপনার জীবনে ইতিবাচক পরিবর্তন আনুক।\n\nভিডিওটি ভালো লাগলে লাইক দিন এবং প্রিয়জনদের সাথে শেয়ার করে নেকি অর্জন করুন।\n\n#IslamicShorts #Allah #IslamicStatus #BanglaWaz #QuranReminder #Shorts #IslamicQuotes",
+      "tags": [
+        "Islamic shorts",
+        "Bangla Islamic status",
+        "Allah",
+        "Quran verse Bangla",
+        "Islamic reminder",
+        "Ahongkar waz",
+        "Shorts video",
+        "Islamic status bangla",
+        "Bangla motivational shorts",
+        "Muslim reminder",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADfrgAAgiCsEg": {
+      "title": "আমরা জান্নাতে যেতে চাই! 🥺 Emotional Islamic Reminder #Shorts",
+      "description": "আল্লাহ তায়ালার রহমত এবং জান্নাত ও জাহান্নামের গভীর বাস্তবতা নিয়ে একটি হৃদয়স্পর্শী ইসলামিক নসীহত। আখিরাতের সফলতা ও নাজাতের জন্য প্রতিটি মুমিনের এই বার্তাটি অনুধাবন করা প্রয়োজন।\n\nMay Allah grant us all Jannatul Firdaus and protect us from the punishment of Jahannam. Take a moment to reflect on your deeds and turn back to Allah with sincere repentance.\n\n#IslamicShorts #BanglaWaz #Jannah #IslamicStatus #Shorts #Jahannam #Allah",
+      "tags": [
+        "bangla waz",
+        "islamic shorts",
+        "jannah",
+        "jahannam",
+        "islamic status",
+        "bangla islamic status",
+        "emotional islamic reminder",
+        "islamic reminder",
+        "jannat status",
+        "allah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADg7gAAgiCsEg": {
+      "title": "জীবনের আসল উদ্দেশ্য কী? জান্নাত পেতে যা করা জরুরি | #Shorts",
+      "description": "জীবনের আসল উদ্দেশ্য কি জানেন? এই শর্ট ভিডিওটিতে সুন্দরভাবে আলোচনা করা হয়েছে কীভাবে কুরআন ও হাদিসের পথে চলে জান্নাত অর্জন করা যায়। নিজের আমল ও আখলাক সুন্দর করতে এই বার্তাটি পুরো দেখুন।\n\nWhat is the true purpose of life? Watch this short Islamic reminder on focusing our lives towards Jannah by following the Quran and Sunnah.\n\n#IslamicReminder #Shorts #Jannah #QuranAndHadith #IslamicQuotes #BanglaIslamicShorts #LifePurpose",
+      "tags": [
+        "islamic shorts",
+        "bangla islamic reminder",
+        "jannah",
+        "purpose of life in islam",
+        "quran and hadith",
+        "islamic status",
+        "deen over dunya",
+        "bangla waz",
+        "islamic video",
+        "allah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADjrgAAgiCsEg": {
+      "title": "নিজের ইচ্ছেমতো চললে কী পরিণতি হয়? Surah Al-A'raf #Shorts",
+      "description": "পবিত্র কুরআনের সূরা আল-আ'রাফে মহান আল্লাহ তাআলা নফসের অন্ধ অনুসারীদের সম্পর্কে এক ভয়াবহ সতর্কবার্তা দিয়েছেন। যারা আল্লাহর বিধান ও রাসূলের সুন্নাহকে উপেক্ষা করে কেবল নিজের প্রবৃত্তির অনুকরণ করে, তাদের পরিণতি অত্যন্ত লাঞ্ছনাদায়ক। \n\nএই ছোট ভিডিওটি আমাদের আত্মশুদ্ধি এবং আল্লাহর আনুগত্যের গুরুত্ব স্মরণ করিয়ে দেয়। প্রতিটি মুসলমানের উচিত নিজের জীবনকে ইসলামের নীতি অনুযায়ী পরিচালিত করা এবং নফসের দাসত্ব থেকে নিজেকে মুক্ত রাখা।\n\nভিডিওটি ভালো লাগলে লাইক দিন এবং অন্যদের সচেতন করতে শেয়ার করুন।\n\n#IslamicShorts #QuranVerse #BanglaWaz #IslamicReminder #SurahAraf #Nafs #Deen #Shorts",
+      "tags": [
+        "surah araf",
+        "islamic reminder bangla",
+        "quran ayat",
+        "bangla waz short",
+        "nafs control in islam",
+        "islamic shorts",
+        "beautiful mosque",
+        "islamic status bangla",
+        "quran bangla tafsir",
+        "deen reminder",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADj7gAAgiCsEg": {
+      "title": "আল্লাহর পরিকল্পনা আপনার স্বপ্নের চেয়েও সেরা 🕊️ #Shorts",
+      "description": "নিশ্চয়ই মহান আল্লাহর পরিকল্পনা আমাদের যেকোনো ধারণার চেয়েও সুন্দর ও নিখুঁত। আপনি যা হারিয়েছেন বা যা প্রত্যাশা করছেন, আল্লাহ হয়তো আপনার জন্য তার চেয়েও বহুগুণ উত্তম কিছু নির্ধারণ করে রেখেছেন।\n\nসবসময় আল্লাহর ফায়সালায় সন্তুষ্ট থাকুন এবং তাঁর ওপর পূর্ণ তাওয়াক্কুল বা ভরসা রাখুন। ধৈর্য ধরুন এবং প্রতিটি পরিস্থিতিতে বলুন—আলহামদুলিল্লাহ (Alhamdulillah)।\n\n#IslamicShorts #AllahsPlan #TrustAllah #Alhamdulillah #IslamicStatus #BanglaIslamicStatus #IslamicQuotes\n\n#Shorts",
+      "tags": [
+        "Allahs plan",
+        "Trust in Allah",
+        "Islamic shorts",
+        "Bangla islamic status",
+        "Alhamdulillah status",
+        "Tawakkul",
+        "Islamic reminder bangla",
+        "Motivational islamic video",
+        "Islamic short video",
+        "Islamic quotes bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADlLgAAgiCsEg": {
+      "title": "ভালো থাকার আসল উপায় ❤️ | Islamic Reminder #Shorts",
+      "description": "ভালো থাকার জন্য মানুষের সঙ্গ নয়, কেবল মহান আল্লাহর রহমতই যথেষ্ট। আপনার জীবনের প্রতিটি পদক্ষেপে আল্লাহর ওপর পূর্ণ আস্থা রাখুন এবং মানসিক প্রশান্তি খুঁজে নিন।\n\nTo find true peace and happiness in life, trust in the mercy of Allah above all else. A heartfelt Islamic reminder to soothe your soul.\n\n#IslamicShorts #Allah #IslamicQuotes #BanglaWaz #FaithInAllah #PeacefulMind #Shorts",
+      "tags": [
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADlbgAAgiCsEg": {
+      "title": "ক্ষমা চাওয়ার সেরা দোয়া | Astaghfirullah Wa Atubu Ilaih #Shorts",
+      "description": "প্রতিদিন তওবা ও এস্তেগফার পাঠ করা মুমিনের জন্য অত্যন্ত গুরুত্বপূর্ণ। মহান আল্লাহ তায়ালার সন্তুষ্টি লাভ এবং সকল গোনাহ থেকে মুক্তির জন্য এই ছোট্ট দোয়াটি নিয়মিত পাঠ করুন: \"আস্তাগফিরুল্লাহ ওয়া আতুবু ইলাইহি\"।\n\nআল্লাহর কাছে বিনম্র চিত্তে ক্ষমা প্রার্থনা করলে মনের প্রশান্তি আসে এবং রিজিক বৃদ্ধি পায়। এই সুন্দর দোয়াটি বেশি বেশি পাঠ করুন এবং সবার সাথে শেয়ার করে নেকি অর্জন করুন।\n\n#IslamicShorts #Istighfar #Dua #Astaghfirullah #IslamicStatus #BanglaWaz #Shorts",
+      "tags": [
+        "astaghfirullah wa atubu ilaih",
+        "istighfar dua",
+        "islamic shorts bangla",
+        "dua for forgiveness",
+        "tawbah dua",
+        "bangla islamic video",
+        "islamic status",
+        "daily dua",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADJAoAAmersEQ": {
+      "title": "চিন্তা করো না, নিশ্চয়ই আল্লাহ সাথে আছেন | La Tahzan #Shorts",
+      "description": "জীবনের কঠিন সময়ে কখনো হতাশ হবেন না। পবিত্র কুরআনের বার্তা: 'লা তাহযান, ইন্নাল্লাহা মায়ানা'—চিন্তা করো না, নিশ্চয়ই আল্লাহ আমাদের সাথে আছেন। সর্বদা আল্লাহর ওপর তাওয়াক্কুল ও ভরসা রাখুন।\n\nWhen life feels overwhelming, always remember you are not alone. Put your trust in Allah and keep a God-centric mind. Peace comes from complete faith in the Almighty.\n\n#IslamicShorts #LaTahzan #Allah #IslamicMotivation #BanglaWaz #QuranReminder #FaithInAllah\n\n#Shorts",
+      "tags": [
+        "la tahzan",
+        "allah",
+        "islamic reminder bangla",
+        "islamic motivation",
+        "bangla islamic shorts",
+        "quran quote bangla",
+        "tawakkul",
+        "faith in allah",
+        "islamic status",
+        "islamic shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3QgAAhAiqUQ": {
+      "title": "তাকদীরের অলৌকিক লিখন ও জান্নাত | Islamic Hadith #Shorts",
+      "description": "হাদিসে বর্ণিত তাকদীরের অসীম রহমত ও তাৎপর্য। মানুষের শেষ পরিণতি আল্লাহ তাআলার ইচ্ছায় কীভাবে বদলে যেতে পারে এবং শেষ ভালো কাজের মাধ্যমে জান্নাত নসিব হয়, তা নিয়ে এক অনুপ্রেরণামূলক ইসলামিক বার্তা।\n\nআল্লাহর রহমতের ওপর বিশ্বাস রাখুন এবং সবসময় নেক আমল করার চেষ্টা করুন। ভিডিওটি ভালো লাগলে লাইক ও সাবস্ক্রাইব করে দ্বীনি বার্তা ছড়িয়ে দিন।\n\n#IslamicShorts #Takdeer #Hadith #BanglaWaz #IslamicStatus #Jannah #Shorts",
+      "tags": [
+        "islamic shorts",
+        "bangla hadith",
+        "takdeer bangla",
+        "islamic status bangla",
+        "allah",
+        "jannah",
+        "hadith status",
+        "bangla islamic video",
+        "motivational islamic quote",
+        "short video bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3ggAAhAiqUQ": {
+      "title": "আল্লাহর উপর ভরসা রাখুন, সব টেনশন দূর হবে 🤲 #Shorts",
+      "description": "জীবনের সকল দুশ্চিন্তা ও টেনশন দূর করার একমাত্র উপায় হলো মহান আল্লাহর ওপর পূর্ণ বিশ্বাস ও তাওয়াক্কুল রাখা। আপনি যখনই আপনার কষ্ট ও চিন্তা আল্লাহর দরবারে সঁপে দেবেন, তখনই আপনার অন্তরে প্রশান্তি আসবে এবং আল্লাহ আপনার ওপর অশেষ রহমত বর্ষণ করবেন।\n\nপ্রতিদিনের সুন্দর ইসলামিক অনুপ্রেরণামূলক ভিডিও দেখতে আমাদের সাথেই থাকুন। এই বার্তাটি ভালো লাগলে লাইক ও শেয়ার করে অন্যদের কাছে পৌঁছে দিন।\n\n#IslamicStatus #IslamicMotivation #Allah #BanglaIslamicShorts #Shorts #Tawakkul #ViralShorts",
+      "tags": [
+        "islamic status",
+        "bangla islamic status",
+        "allah er opor bishwas",
+        "tension door korar upay",
+        "islamic motivational short",
+        "bangla waz shorts",
+        "tawakkul allah",
+        "islamic quotes in bengali",
+        "allah short video",
+        "bangla islamic video",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3wgAAhAiqUQ": {
+      "title": "স্বামী খুশি থাকলে স্ত্রী জান্নাতি 🤲 Islamic Hadith #Shorts",
+      "description": "হযরত মুহাম্মদ (সাঃ) এর প্রিয় হাদীস অনুযায়ী—স্বামী সন্তুষ্ট থাকা অবস্থায় যদি কোনো স্ত্রী মৃত্যুবরণ করে, তবে সে স্ত্রী জান্নাতি। দাম্পত্য জীবনে পারস্পরিক ভালোবাসা ও দ্বীনি মর্যাদা বজায় রাখা প্রতিটি মুসলিমের জন্য অত্যন্ত গুরুত্বপূর্ণ।\n\nইসলামিক সুন্দর বাণী ও হাদীস সম্পর্কিত এই শর্টটি আপনার প্রিয়জনদের সাথে শেয়ার করুন এবং নেকি অর্জন করুন। আল্লাহ আমাদের সকলকে উত্তম আমল করার তৌফিক দান করুন, আমীন।\n\n#IslamicQuotes #Hadith #BanglaIslamic #Makkah #Jannah #Islam #Shorts #ViralShorts",
+      "tags": [
+        "islamic quote",
+        "hadith in bengali",
+        "jannah",
+        "makkah shorts",
+        "husband wife in islam",
+        "bangla islamic status",
+        "prophet muhammad quote",
+        "islamic motivational status",
+        "umrah status",
+        "bengali hadith",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4AgAAhAiqUQ": {
+      "title": "সকালে ও সন্ধ্যায় ৭ বার এই দোয়াটি পড়ুন 🤲 Hasbi Allahu #Shorts",
+      "description": "রাসূলুল্লাহ (সা.) বলেছেন, যে ব্যক্তি সকাল ও সন্ধ্যায় সাতবার পাঠ করবে: 'হাসবিয়াল্লাহু লা ইলাহা ইল্লা হুওয়া আলাইহি তাওয়াক্কালতু ওয়া হুয়া রব্বুল আরশিল আজীম', মহান আল্লাহ তার দুনিয়া ও আখেরাতের সব চিন্তার জন্য যথেষ্ট হয়ে যাবেন।\n\nপ্রতিদিন সকাল এবং সন্ধ্যায় আল্লাহ তায়ালার ওপর পূর্ণ ভরসা রেখে এই শক্তিশালী দোয়াটি আমল করুন। ইনশাআল্লাহ আপনার সকল পেরেশানি দূর হয়ে মনে প্রশান্তি আসবে।\n\nভিডিওটি ভালো লাগলে লাইক দিন এবং অন্যদের উপকারের জন্য শেয়ার করুন। আরও এমন ইসলামিক আমল ও মোটিভেশনাল ভিডিও পেতে আমাদের চ্যানেলটি সাবস্ক্রাইব করে পাশে থাকুন।\n\n#HasbiAllahu #IslamicShorts #Dua #IslamicStatus #BanglaWaz #DailyDua #Sunnah #Shorts",
+      "tags": [
+        "hasbi allahu",
+        "morning evening dua",
+        "islamic shorts bangla",
+        "shokaler dua",
+        "doya o amol",
+        "powerful islamic dua",
+        "hasbiyallahu la ilaha illa huwa",
+        "bengali islamic reminder",
+        "quran hadith bangla",
+        "islamic status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4QgAAhAiqUQ": {
+      "title": "কঠিন সময়ে মহান আল্লাহকে স্মরণ করুন 🤲 | Heart Touching Reminder #Shorts",
+      "description": "🖤 জীবনের প্রতিটি কঠিন মুহূর্তে হতাশ না হয়ে সর্বদা মহান আল্লাহর ওপর ভরসা রাখুন। তিনি আপনার চোখের জল দেখতে পান এবং অতি শীঘ্রই আপনার জীবনের সব অন্ধকার দূর করে দেবেন।\n\nNever lose hope in the mercy of Almighty Allah. When life feels overwhelming, turn your heart to your Creator. This aesthetic visual reminder is meant to bring peace to your troubled soul.\n\nSubscribe to the channel for daily emotional Islamic reminders, motivational quotes, and heart-touching short videos.\n\n#IslamicShorts #Allah #EmotionalStatus #IslamicReminder #FaithInAllah #Shorts #Motivational",
+      "tags": [
+        "islamic shorts",
+        "emotional islamic status",
+        "allah status",
+        "bengali islamic video",
+        "islamic reminder",
+        "aesthetic status",
+        "islamic motivation",
+        "allah trust status",
+        "heart touching islamic video",
+        "short motivational video",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4ggAAhAiqUQ": {
+      "title": "আল্লাহ্‌র কাছে যা চাওয়ার চেয়ে নিন 🤲 Aesthetic Islamic Quote #Shorts",
+      "description": "গোটা বিশ্বের সবাই যা কিছু চাইবে, একমাত্র মহান আল্লাহ্‌ তাআলাই তা পূরণ করার ক্ষমতা রাখেন। নিজের সমস্ত চাওয়া ও কষ্ট আল্লাহ্‌র দরবারে প্রকাশ করুন, তিনি কখনো কাউকে খালি হাতে ফেরান না।\n\nLife is full of struggles, but trusting Allah's unlimited power brings true peace to the heart. Never lose hope and keep making sincere dua.\n\nSubscribe for more beautiful aesthetic Islamic reminders, Bengali quotes, and daily motivation.\n\n#IslamicStatus #BengaliIslamicQuote #Allah #IslamicMotivation #AestheticStatus #Shorts",
+      "tags": [
+        "bengali islamic status",
+        "islamic reminder",
+        "allah status",
+        "aesthetic islamic quote",
+        "emotional islamic shorts",
+        "bengali caption video",
+        "islamic motivation",
+        "dua motivation",
+        "bengali aesthetic status",
+        "youtube shorts bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADJgoAAmersEQ": {
+      "title": "আল্লাহ যা কপালে রেখেছেন তা হবেই ❤️ | Trust in Allah #Shorts",
+      "description": "আল্লাহ তায়ালা আমাদের তাকদিরে যা লিখে রেখেছেন, তা অবশ্যই ঘটবে। সমগ্র পৃথিবী একত্রিত হলেও আল্লাহর নির্ধারিত ফয়সালা পরিবর্তন করতে পারবে না। তাই জীবনের প্রতিটি পদক্ষেপে আল্লাহর সিদ্ধান্তের ওপর পূর্ণ তাওয়াক্কুল রাখুন।\n\nWhatever Allah has decreed for you will reach you, and whatever is not meant for you will never happen. Trust in Allah's plan and stay patient.\n\n#IslamicShorts #Allah #Tawakkul #IslamicStatus #BanglaIslamicStatus #FaithInAllah #IslamicReminder\n\n#Shorts",
+      "tags": [
+        "allah status",
+        "islamic shorts",
+        "bangla islamic status",
+        "tawakkul in allah",
+        "allah quotes",
+        "islamic reminder bangla",
+        "faith in allah",
+        "takdir status",
+        "islamic motivation",
+        "bangla shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADJwoAAmersEQ": {
+      "title": "আপনার প্রথম কাজ কি? মন শান্ত করার জিকির #Shorts",
+      "description": "This Islamic nature status Bengali video reminds us that our first task should be remembering Allah through Dhikr.\nEnjoy the peaceful mountain scenery and clouds while reciting Astaghfirullah for a calm heart. These spiritual reminders are essential for a productive and blessed day.\nDo you start your day with Dhikr?\nSubscribe for more daily peaceful reminders.\n\n#Shorts #IslamicStatus #BengaliReminders #PeacefulNature #Dhikr",
+      "tags": [
+        "Islamic nature status Bengali",
+        "মন শান্ত করার জিকির",
+        "আপনার প্রথম কাজ কি",
+        "Islamic status video",
+        "Astaghfirullah status",
+        "Nature scenery with dhikr",
+        "Islamic shorts Bengali",
+        "Islamic whatsapp status",
+        "Spiritual nature video",
+        "Daily Dhikr reminder",
+        "Islamic reminders",
+        "Nature",
+        "Bengali",
+        "Shorts"
+      ],
+      "is_short": true
+    },
+    "AgADKQoAAmersEQ": {
+      "title": "Beautiful Mosque View and Peaceful Islamic Vibes #Shorts",
+      "description": "Experience a peaceful moment with this beautiful mosque view under a clear sky. This short video captures the serene Islamic atmosphere, reminding us of faith and tranquility. Take a moment to reflect and connect with your inner peace.\n\nWhat is your favorite peaceful place to visit? Please like and subscribe for more peaceful shorts!\n\n#Shorts #IslamicStatus #MosqueView #PeacefulVibes #PeacefulMosqueView",
+      "tags": [
+        "peaceful mosque view",
+        "islamic status shorts",
+        "beautiful mosque",
+        "peaceful islamic vibes",
+        "allah status",
+        "muslim shorts",
+        "serene mosque minaret",
+        "islamic shorts video",
+        "shorts",
+        "islamic"
+      ],
+      "is_short": true
+    },
+    "AgADKgoAAmersEQ": {
+      "title": "মনে মনে আল্লাহকে ডাকলে কী হয়? 🕊️ Islamic Short Reminder #Shorts",
+      "description": "মনে মনে আল্লাহকে ডাকলে তিনি কীভাবে আপনার ডাকে সাড়া দেন জেনে নিন।\n\nআমরা যখন অন্তরে আল্লাহ তাআলাকে স্মরণ করি, অসুস্থতা থেকে শেফা চাই কিংবা রিজিকের পেরেশানি দূর করার প্রার্থনা করি, মহান আল্লাহ আমাদের ডাকে সাড়া দেন। অন্তরের সব কথা কেবল তিনিই শোনেন।\n\nআপনি কি প্রতিদিন মনে মনে আল্লাহকে স্মরণ করেন? কমেন্টে লিখুন 'আমিন' এবং ইসলামিক সুন্দর কথা জানতে সাবস্ক্রাইব করুন।\n\n#Shorts #IslamicReminder #Allah #IslamicShorts #Dua",
+      "tags": [
+        "মনে মনে আল্লাহকে ডাকলে কী হয়",
+        "allah ke mone mone dakle ki hoy",
+        "islamic reminder bangla",
+        "allah ke daka",
+        "bangla islamic short",
+        "allah k dakar fojilot",
+        "dua for riziq and shifa",
+        "islamic short video",
+        "allah status bangla",
+        "islamic advice bangla",
+        "islamic video",
+        "allah",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADLAoAAmersEQ": {
+      "title": "এই দুনিয়ার জীবন চিরস্থায়ী নয় | Islamic Reminder #Shorts",
+      "description": "এই দুনিয়ার জীবন চিরস্থায়ী নয়—সবকিছুই ক্ষণস্থায়ী। গ্রামবাংলার মনোরম সূর্যাস্তের প্রাকৃতিক দৃশ্যের সাথে জীবনের গভীর সত্য উপলব্ধি করুন। পরকালের প্রস্তুতি নিতে এবং মন শান্ত রাখতে এই ইসলামিক নসিহত অত্যন্ত গুরুত্বপূর্ণ। আপনার মনে এই দৃশ্য দেখে কী অনুভূতি হলো? কমেন্টে জানান এবং দ্বীনি বার্তার জন্য সাবস্ক্রাইব করুন।\n\n#Shorts #IslamicReminder #BanglaWaz #LifeReality #NatureBeauty",
+      "tags": [
+        "এই দুনিয়ার জীবন চিরস্থায়ী নয়",
+        "duniar jibon chirosthayi noy",
+        "islamic reminder bangla",
+        "bangla islamic short",
+        "short waz bangla",
+        "islamic status video",
+        "village nature bangladesh",
+        "dunia temporary islamic status",
+        "bangla short waz",
+        "islamic motivational shorts",
+        "islamic shorts",
+        "bangla waz",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADLQoAAmersEQ": {
+      "title": "বিপদে ধৈর্য ধারণের সেরা দোয়া | Islamic Dua For Patience #Shorts",
+      "description": "কঠিন সময়ে মানসিক শান্তি পেতে বিপদে ধৈর্য ধারণের দোয়া ও আল্লাহর সাহায্য চেয়ে এই দোয়াটি পড়ুন।\nভিডিওতে বর্ণিত দোয়ায় বিপদে সবর করার সাওয়াব এবং হারানো জিনিসের চেয়ে উত্তম প্রতিদানের প্রার্থনা করা হয়েছে। যেকোনো দুঃসময়ে আল্লাহর ওপর ভরসা রাখা মুমিনের অন্যতম গুণ।\nআপনি কি নিয়মিত এই দোয়াটি পড়েন? কমেন্টে জানান এবং ইসলামিক ভিডিও পেতে সাবস্ক্রাইব করুন।\n\n#Shorts #IslamicDua #PatienceInIslam #BanglaWaz #Dua",
+      "tags": [
+        "বিপদে ধৈর্য ধারণের দোয়া",
+        "bipode dhorjo dharon dua",
+        "bipod muktir dua",
+        "islamic dua for patience",
+        "বিপদের দোয়া",
+        "ধৈর্য ধারণের ফজিলত",
+        "dua for hardship and sorrow",
+        "bangla islamic shorts",
+        "mizanur rahman azhari dua",
+        "islamic motivational speech",
+        "subhanallah",
+        "islamic status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADLgoAAmersEQ": {
+      "title": "মা বাবার জন্য সর্বশ্রেষ্ঠ দোয়া | Surah Ibrahim Ayah 41 #Shorts",
+      "description": "মা বাবার জন্য দোয়া হিসেবে সূরা ইব্রাহিমের ৪১ নম্বর আয়াত অত্যন্ত ফজিলতপূর্ণ। এই ভিডিওতে পিতামাতার মাগফিরাতের জন্য পবিত্র কোরআনের বিশেষ দোয়া ও তার উচ্চারণ প্রদর্শন করা হয়েছে। প্রতিদিন মা-বাবার জন্য এই দোয়া পাঠ করুন। আপনি কি প্রতিদিন মা-বাবার জন্য দোয়া করেন? কমেন্টে জানান এবং আরও ইসলামিক ভিডিওর জন্য সাবস্ক্রাইব করুন!\n\n#Shorts #IslamicDua #QuranSurah #MaBabarDua #SurahIbrahim",
+      "tags": [
+        "মা বাবার জন্য দোয়া",
+        "ma babar jonno dua",
+        "surah ibrahim ayah 41",
+        "paitamatar jonno dua",
+        "parents dua quran",
+        "rabbighfir li wa liwalidayya",
+        "মা বাবার মাগফিরাতের দোয়া",
+        "islamic short video",
+        "quran recitation short",
+        "bangla dua",
+        "islamic status video",
+        "quranic dua for parents",
+        "surah ibrahim ayat 41 bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADLwoAAmersEQ": {
+      "title": "আস্তাগফিরুল্লাহ ওয়াাতুবু ইলাইহি | Astaghfirullah Dua #Shorts",
+      "description": "Recite আস্তাগফিরুল্লাহ ওয়াাতুবু ইলাইহি (Astaghfirullah Wa Atubu Ilaih) to seek immediate forgiveness from Almighty Allah.\n\nThis short Islamic reminder emphasizes the importance of daily Istighfar and sincere repentance for past sins. Turning to Allah with a humble heart brings peace, mercy, and endless blessings.\n\nHow often do you recite Istighfar every day? Share your thoughts below and subscribe for more daily Islamic reminders!\n\n#Shorts #IslamicShorts #Astaghfirullah #Istighfar #Tauba",
+      "tags": [
+        "astaghfirullah wa atubu ilaih",
+        "আস্তাগফিরুল্লাহ ওয়াাতুবু ইলাইহি",
+        "istighfar dua",
+        "tauba r dua",
+        "astaghfirullah shorts",
+        "seeking forgiveness in islam",
+        "islamic status bangla",
+        "daily istighfar benefits",
+        "islamic reminder shorts",
+        "bangla islamic short video",
+        "islamic dua shorts",
+        "islamic status",
+        "dua",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADMAoAAmersEQ": {
+      "title": "কুল্লু নাফসিন জাইকাতুল মাউত | Islamic Status #Shorts",
+      "description": "কুল্লু নাফসিন জাইকাতুল মাউত — প্রত্যেক আত্মা মৃত্যুর স্বাদ গ্রহণ করবে।\n\nএই ভিডিওটিতে পবিত্র কুরআনের মৃত্যুর স্মরণবিষয়ক একটি তাৎপর্যপূর্ণ বাণী তুলে ধরা হয়েছে। সুন্দর প্রাকৃতিক দৃশ্যের সাথে ইসলামিক এই রিমাইন্ডারটি আমাদের জীবন ও আমল নিয়ে চিন্তা করতে উদ্বুদ্ধ করে।\n\nকুরআনের এই সত্যটি কি আপনার হৃদয় স্পর্শ করেছে? মন্তব্য করে আপনার মতামত লিখুন এবং প্রতিনিয়ত সুন্দর ইসলামিক ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।\n\n#Shorts #IslamicStatus #QuranVerse #KulluNafsin #IslamicReminder",
+      "tags": [
+        "কুল্লু নাফসিন জাইকাতুল মাউত",
+        "Kullu Nafsin Zaikatul Mawt",
+        "প্রত্যেক আত্মা মৃত্যুর স্বাদ পাবে",
+        "Islamic status bangla",
+        "Quran verse bangla text",
+        "Islamic short video bangla",
+        "Bangla Quran status",
+        "Islamic reminder shorts",
+        "Quranic Ayat status",
+        "Bangla Islamic video",
+        "Quran quote status",
+        "Islamic Shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADMQoAAmersEQ": {
+      "title": "নিশ্চয়ই আমি আমার রবের দিকে যাচ্ছি #Shorts",
+      "description": "নিশ্চয়ই আমি আমার রবের দিকে যাচ্ছি, তিনি আমাকে সঠিক পথ দেখাবেন। এই ইসলামিক শর্টস ভিডিওটিতে সুন্দর একটি কুরআনিক আয়াতের বাংলা অর্থ ও উচ্চারণ তুলে ধরা হয়েছে যা আপনার মনকে শান্ত করবে। এমন আরও সুন্দর ইসলামিক ভিডিও দেখতে চ্যানেলটি সাবস্ক্রাইব করুন। আপনার প্রিয় ইসলামিক আয়াত কোনটি? #Shorts #IslamicStatus #QuranicAyat\n\n#Shorts #নশচয #IslamicStatusBangla #QuranicAyatBangla #IslamicShortsBangla",
+      "tags": [
+        "নিশ্চয়ই আমি আমার রবের দিকে যাচ্ছি",
+        "Islamic status bangla",
+        "Quranic ayat bangla meaning",
+        "Islamic shorts bangla",
+        "Quran quotes bangla",
+        "Islamic video",
+        "Quran verse status",
+        "Islamic reminder",
+        "Peaceful islamic status",
+        "Shorts"
+      ],
+      "is_short": true
+    },
+    "AgADMgoAAmersEQ": {
+      "title": "নামাজ কখনও ছাড়বেন না 🤲 | Namaz Status #Shorts",
+      "description": "নামাজ কখনও ছাড়বেন না, কারণ নামাজ আপনার কাছে যত প্রিয়, আল্লাহর কাছে আপনিও ততটাই প্রিয়।\n\nThis short Islamic status reminds us of the immense value of regular prayer and staying connected to Allah. Let this beautiful view and powerful spiritual line inspire your daily worship.\n\nDo you complete all five daily prayers? Let us know in the comments and subscribe for more inspiring Islamic quotes!\n\n#Shorts #IslamicStatus #Namaz #BanglaIslamic #IslamicQuotes",
+      "tags": [
+        "namaz kakhono charben na",
+        "islamic status bangla",
+        "namaz er gurutto",
+        "bangla islamic status",
+        "islamic reminder shorts",
+        "namaz motivational status",
+        "allah quotes bangla",
+        "islamic video status",
+        "deeni status bangla",
+        "namaz status",
+        "islamic shorts",
+        "bangla quotes",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADMwoAAmersEQ": {
+      "title": "সহজ হিসাবের শক্তিশালী দোয়া | Allahumma Hasibni Hisaban Yasira #Shorts",
+      "description": "সহজ হিসাবের জন্য এই দোয়াটি পড়ুন: আল্লাহুম্মা হাসিবনি হিসাবাই ইয়াসিরা।\nএই ভিডিওতে রয়েছে আখেরাতের হিসাব সহজ হওয়ার অত্যন্ত বরকতময় একটি দোয়া, যার বাংলা উচ্চারণ ও সহজ অর্থ সুন্দরভাবে তুলে ধরা হয়েছে। প্রতিদিনের আমলে এই দোয়া পাঠ করার মাধ্যমে আল্লাহর রহমত কামনা করুন।\nআপনি কি এই দোয়াটি মুখস্থ করেছেন? ইসলামিক এমন সুন্দর ভিডিও নিয়মিত পেতে সাবস্ক্রাইব করুন।\n\n#Shorts #IslamicDua #Dua #HasibniHisabanYasira #IslamicShorts",
+      "tags": [
+        "allahumma hasibni hisaban yasira",
+        "আল্লাহুম্মা হাসিবনি হিসাবাই ইয়াসিরা",
+        "হিসাব সহজ করার দোয়া",
+        "hisab shohoj korar dua",
+        "hasibni hisaban yasira dua",
+        "allahumma hasibni hisaban yaseera",
+        "islamic dua shorts",
+        "protidin porar dua",
+        "bangla islamic dua",
+        "dua for easy reckoning",
+        "islamic shorts bangla",
+        "short dua bangla",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADNAoAAmersEQ": {
+      "title": "ঘুমানোর আগে যে দোয়া পড়লে আল্লাহ হেফাজত করেন | Ghumanor Dua #Shorts",
+      "description": "ঘুমানোর দোয়া শিখুন যা প্রিয় নবী সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম পাঠ করতে বলেছেন।\nএই ভিডিওতে রয়েছে ঘুমাতে যাওয়ার সুন্নত আমল ও নিজেকে আল্লাহর কাছে সঁপে দেওয়ার দোয়া। প্রতিদিন ঘুমের আগে এই দোয়া পাঠ করলে আত্মিক শান্তি ও নিরাপত্তা মেলে।\nআপনি কি ঘুমানোর আগে এই দোয়াটি নিয়মিত পড়েন? কমেন্টে জানান এবং ইসলামিক ভিডিও পেতে চ্যানেলটি সাবস্ক্রাইব করুন।\n\n#Shorts #GhumanorDua #IslamicDua #Sunnah #IslamicShorts",
+      "tags": [
+        "ghumanor dua",
+        "ঘুমানোর দোয়া",
+        "ghumanor ager dua",
+        "sleeping dua in islam",
+        "ঘুমানোর সুন্নাত আমল",
+        "allahumma inni aslamtu wajhi ilaika",
+        "shobar ager dua",
+        "daily islamic dua bangla",
+        "bangla islamic shorts",
+        "islamic dua",
+        "sunnah dua",
+        "islamic status",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADNQoAAmersEQ": {
+      "title": "Astaghfirullah wa atubu ilaih beautiful reminder #Shorts",
+      "description": "Recite Astaghfirullah wa atubu ilaih to seek forgiveness from Allah every single day.\nThis short Islamic reminder highlights the importance of making istighfar and repenting.\nReflect on these powerful words to purify your heart and soul.\nHow often do you seek forgiveness each day? Subscribe for more daily Islamic reminders.\n\n#Shorts #Astaghfirullah #IslamicReminder #ShortsVideo #AstaghfirullahWaAtubu",
+      "tags": [
+        "astaghfirullah wa atubu ilaih",
+        "astaghfirullah",
+        "seeking forgiveness in islam",
+        "islamic short reminder",
+        "daily istighfar",
+        "islamic status",
+        "quran dua shorts",
+        "islamic shorts",
+        "repentance in islam",
+        "allah forgiveness",
+        "islam",
+        "short",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgADNgoAAmersEQ": {
+      "title": "গ্রামের অপরূপ সূর্যাস্ত ও একাকী বটবৃক্ষ | Village Sunset Scenery #Shorts",
+      "description": "Experience the breathtaking beauty of a village sunset with this peaceful view of a solitary tree against the golden evening sky.\n\nWatch this calming nature scene featuring a solitary tree on a rural field as dusk sets in. Rural landscape moments like this remind us of the peaceful serenity and quiet charm of nature.\n\nDo you love watching evening sunset in the village? Let us know in the comments and subscribe for more peaceful nature visuals!\n\n#Shorts #VillageSunset #NatureBeauty #SunsetView #RuralScenery",
+      "tags": [
+        "village sunset",
+        "village sunset view",
+        "beautiful sunset scene",
+        "solitary tree sunset",
+        "rural nature video",
+        "village scenery shorts",
+        "sunset nature scenery",
+        "গ্রামের সূর্যাস্ত",
+        "sunset landscape video",
+        "peaceful nature shorts",
+        "golden hour landscape",
+        "calm nature view",
+        "nature shorts",
+        "shorts"
+      ],
+      "is_short": true
+    }
+  },
+  "scheduled_slots": {
+    "YzZvcS41DLw": "2026-12-18T11:00:00Z",
+    "SYBrjOa4jM8": "2026-12-18T15:00:00Z",
+    "v9_k6aHhklw": "2026-12-18T17:00:00Z",
+    "gFkBOD3XgcY": "2026-12-19T02:00:00Z",
+    "qI88nTjyvWs": "2026-12-19T05:00:00Z",
+    "5VT4zZA4-rI": "2026-12-19T11:00:00Z",
+    "8F7-7vYVou0": "2026-12-19T17:00:00Z"
+  },
+  "last_channel_msg_id": 281,
+  "last_alert": "",
+  "last_block_notice": "",
+  "usage": {
+    "date": "2026-12-18",
+    "pt_date": "2026-12-18",
+    "utc_date": "2026-12-18",
+    "month": "2026-12",
+    "youtube_units_today": 7,
+    "gemini_requests_today": 4,
+    "groq_requests_today": 3,
+    "groq_audio_sec_today": 43,
+    "telegram_errors_today": 0,
+    "github_minutes_month": 159,
+    "uploads_today": 4,
+    "uploads_month": 64
+  },
+  "pending_manual_schedule": {},
+  "session_backup": {
+    "chat": "-1005765662136",
+    "message_id": 280,
+    "file_id": "BQACAgUAAyEGAAMBV6kFuAACARhrI6Kf7PjjIivgQa8T6OZjPYgXFAACNCEAApNLIVVEisPFmLwS4j0E",
+    "enc": true,
+    "ts": 1797497503.7617352
+  },
+  "last_scan_ok": true,
+  "plan": {
+    "updated": "2026-12-18 14:53",
+    "mode": "automatic",
+    "slots": [
+      "08:00",
+      "11:00",
+      "17:00",
+      "23:00"
+    ],
+    "pending": 98,
+    "scheduled": 7,
+    "planned": 98,
+    "items": [
+      [
+        "2026-12-18 17:00",
+        "S",
+        "কুল্লু নাফসিন জাইকাতুল মাউত | Islamic St"
+      ],
+      [
+        "2026-12-18 21:00",
+        "S",
+        "নিশ্চয়ই আমি আমার রবের দিকে যাচ্ছি #Shor"
+      ],
+      [
+        "2026-12-18 23:00",
+        "S",
+        "নামাজ কখনও ছাড়বেন না 🤲 | Namaz Status #"
+      ],
+      [
+        "2026-12-19 08:00",
+        "S",
+        "সহজ হিসাবের শক্তিশালী দোয়া | Allahumma "
+      ],
+      [
+        "2026-12-19 11:00",
+        "S",
+        "ঘুমানোর আগে যে দোয়া পড়লে আল্লাহ হেফাজত ক"
+      ],
+      [
+        "2026-12-19 17:00",
+        "S",
+        "Astaghfirullah wa atubu ilaih beautiful "
+      ],
+      [
+        "2026-12-19 23:00",
+        "S",
+        "গ্রামের অপরূপ সূর্যাস্ত ও একাকী বটবৃক্ষ "
+      ],
+      [
+        "2026-12-20 08:00",
+        "P",
+        "চ্যানেল ভিডিও #85"
+      ],
+      [
+        "2026-12-20 11:00",
+        "P",
+        "চ্যানেল ভিডিও #86"
+      ],
+      [
+        "2026-12-20 17:00",
+        "P",
+        "চ্যানেল ভিডিও #87"
+      ],
+      [
+        "2026-12-20 23:00",
+        "P",
+        "চ্যানেল ভিডিও #88"
+      ],
+      [
+        "2026-12-21 08:00",
+        "P",
+        "চ্যানেল ভিডিও #89"
+      ],
+      [
+        "2026-12-21 11:00",
+        "P",
+        "চ্যানেল ভিডিও #90"
+      ],
+      [
+        "2026-12-21 17:00",
+        "P",
+        "চ্যানেল ভিডিও #91"
+      ],
+      [
+        "2026-12-21 23:00",
+        "P",
+        "চ্যানেল ভিডিও #92"
+      ],
+      [
+        "2026-12-22 08:00",
+        "P",
+        "চ্যানেল ভিডিও #93"
+      ],
+      [
+        "2026-12-22 11:00",
+        "P",
+        "চ্যানেল ভিডিও #94"
+      ],
+      [
+        "2026-12-22 17:00",
+        "P",
+        "চ্যানেল ভিডিও #95"
+      ],
+      [
+        "2026-12-22 23:00",
+        "P",
+        "চ্যানেল ভিডিও #96"
+      ],
+      [
+        "2026-12-23 08:00",
+        "P",
+        "চ্যানেল ভিডিও #97"
+      ],
+      [
+        "2026-12-23 11:00",
+        "P",
+        "চ্যানেল ভিডিও #98"
+      ],
+      [
+        "2026-12-23 17:00",
+        "P",
+        "চ্যানেল ভিডিও #99"
+      ],
+      [
+        "2026-12-23 23:00",
+        "P",
+        "চ্যানেল ভিডিও #101"
+      ],
+      [
+        "2026-12-24 08:00",
+        "P",
+        "চ্যানেল ভিডিও #102"
+      ],
+      [
+        "2026-12-24 11:00",
+        "P",
+        "চ্যানেল ভিডিও #103"
+      ],
+      [
+        "2026-12-24 17:00",
+        "P",
+        "চ্যানেল ভিডিও #104"
+      ],
+      [
+        "2026-12-24 23:00",
+        "P",
+        "চ্যানেল ভিডিও #112"
+      ],
+      [
+        "2026-12-25 08:00",
+        "P",
+        "চ্যানেল ভিডিও #114"
+      ],
+      [
+        "2026-12-25 11:00",
+        "P",
+        "চ্যানেল ভিডিও #116"
+      ],
+      [
+        "2026-12-25 17:00",
+        "P",
+        "চ্যানেল ভিডিও #118"
+      ],
+      [
+        "2026-12-25 23:00",
+        "P",
+        "চ্যানেল ভিডিও #120"
+      ],
+      [
+        "2026-12-26 08:00",
+        "P",
+        "চ্যানেল ভিডিও #122"
+      ],
+      [
+        "2026-12-26 11:00",
+        "P",
+        "চ্যানেল ভিডিও #124"
+      ],
+      [
+        "2026-12-26 17:00",
+        "P",
+        "চ্যানেল ভিডিও #126"
+      ],
+      [
+        "2026-12-26 23:00",
+        "P",
+        "চ্যানেল ভিডিও #128"
+      ],
+      [
+        "2026-12-27 08:00",
+        "P",
+        "চ্যানেল ভিডিও #130"
+      ],
+      [
+        "2026-12-27 11:00",
+        "P",
+        "চ্যানেল ভিডিও #132"
+      ],
+      [
+        "2026-12-27 17:00",
+        "P",
+        "চ্যানেল ভিডিও #134"
+      ],
+      [
+        "2026-12-27 23:00",
+        "P",
+        "চ্যানেল ভিডিও #136"
+      ],
+      [
+        "2026-12-28 08:00",
+        "P",
+        "চ্যানেল ভিডিও #138"
+      ],
+      [
+        "2026-12-28 11:00",
+        "P",
+        "চ্যানেল ভিডিও #140"
+      ],
+      [
+        "2026-12-28 17:00",
+        "P",
+        "চ্যানেল ভিডিও #142"
+      ],
+      [
+        "2026-12-28 23:00",
+        "P",
+        "চ্যানেল ভিডিও #144"
+      ],
+      [
+        "2026-12-29 08:00",
+        "P",
+        "চ্যানেল ভিডিও #148"
+      ],
+      [
+        "2026-12-29 11:00",
+        "P",
+        "চ্যানেল ভিডিও #150"
+      ],
+      [
+        "2026-12-29 17:00",
+        "P",
+        "চ্যানেল ভিডিও #152"
+      ],
+      [
+        "2026-12-29 23:00",
+        "P",
+        "চ্যানেল ভিডিও #154"
+      ],
+      [
+        "2026-12-30 08:00",
+        "P",
+        "চ্যানেল ভিডিও #156"
+      ],
+      [
+        "2026-12-30 11:00",
+        "P",
+        "চ্যানেল ভিডিও #158"
+      ],
+      [
+        "2026-12-30 17:00",
+        "P",
+        "চ্যানেল ভিডিও #160"
+      ],
+      [
+        "2026-12-30 23:00",
+        "P",
+        "চ্যানেল ভিডিও #162"
+      ],
+      [
+        "2026-12-31 08:00",
+        "P",
+        "চ্যানেল ভিডিও #164"
+      ],
+      [
+        "2026-12-31 11:00",
+        "P",
+        "চ্যানেল ভিডিও #166"
+      ],
+      [
+        "2026-12-31 17:00",
+        "P",
+        "চ্যানেল ভিডিও #168"
+      ],
+      [
+        "2026-12-31 23:00",
+        "P",
+        "চ্যানেল ভিডিও #170"
+      ],
+      [
+        "2027-01-01 08:00",
+        "P",
+        "চ্যানেল ভিডিও #172"
+      ],
+      [
+        "2027-01-01 11:00",
+        "P",
+        "চ্যানেল ভিডিও #174"
+      ],
+      [
+        "2027-01-01 17:00",
+        "P",
+        "চ্যানেল ভিডিও #176"
+      ],
+      [
+        "2027-01-01 23:00",
+        "P",
+        "চ্যানেল ভিডিও #178"
+      ],
+      [
+        "2027-01-02 08:00",
+        "P",
+        "চ্যানেল ভিডিও #180"
+      ],
+      [
+        "2027-01-02 11:00",
+        "P",
+        "চ্যানেল ভিডিও #182"
+      ],
+      [
+        "2027-01-02 17:00",
+        "P",
+        "চ্যানেল ভিডিও #184"
+      ],
+      [
+        "2027-01-02 23:00",
+        "P",
+        "চ্যানেল ভিডিও #186"
+      ],
+      [
+        "2027-01-03 08:00",
+        "P",
+        "চ্যানেল ভিডিও #188"
+      ],
+      [
+        "2027-01-03 11:00",
+        "P",
+        "চ্যানেল ভিডিও #190"
+      ],
+      [
+        "2027-01-03 17:00",
+        "P",
+        "চ্যানেল ভিডিও #192"
+      ],
+      [
+        "2027-01-03 23:00",
+        "P",
+        "চ্যানেল ভিডিও #194"
+      ],
+      [
+        "2027-01-04 08:00",
+        "P",
+        "চ্যানেল ভিডিও #196"
+      ],
+      [
+        "2027-01-04 11:00",
+        "P",
+        "চ্যানেল ভিডিও #198"
+      ],
+      [
+        "2027-01-04 17:00",
+        "P",
+        "চ্যানেল ভিডিও #200"
+      ],
+      [
+        "2027-01-04 23:00",
+        "P",
+        "চ্যানেল ভিডিও #202"
+      ],
+      [
+        "2027-01-05 08:00",
+        "P",
+        "চ্যানেল ভিডিও #204"
+      ],
+      [
+        "2027-01-05 11:00",
+        "P",
+        "চ্যানেল ভিডিও #206"
+      ],
+      [
+        "2027-01-05 17:00",
+        "P",
+        "চ্যানেল ভিডিও #208"
+      ],
+      [
+        "2027-01-05 23:00",
+        "P",
+        "চ্যানেল ভিডিও #210"
+      ],
+      [
+        "2027-01-06 08:00",
+        "P",
+        "চ্যানেল ভিডিও #212"
+      ],
+      [
+        "2027-01-06 11:00",
+        "P",
+        "চ্যানেল ভিডিও #215"
+      ],
+      [
+        "2027-01-06 17:00",
+        "P",
+        "চ্যানেল ভিডিও #217"
+      ],
+      [
+        "2027-01-06 23:00",
+        "P",
+        "চ্যানেল ভিডিও #219"
+      ],
+      [
+        "2027-01-07 08:00",
+        "P",
+        "চ্যানেল ভিডিও #221"
+      ],
+      [
+        "2027-01-07 11:00",
+        "P",
+        "চ্যানেল ভিডিও #223"
+      ],
+      [
+        "2027-01-07 17:00",
+        "P",
+        "চ্যানেল ভিডিও #225"
+      ],
+      [
+        "2027-01-07 23:00",
+        "P",
+        "চ্যানেল ভিডিও #227"
+      ],
+      [
+        "2027-01-08 08:00",
+        "P",
+        "চ্যানেল ভিডিও #229"
+      ],
+      [
+        "2027-01-08 11:00",
+        "P",
+        "চ্যানেল ভিডিও #231"
+      ],
+      [
+        "2027-01-08 17:00",
+        "P",
+        "চ্যানেল ভিডিও #233"
+      ],
+      [
+        "2027-01-08 23:00",
+        "P",
+        "চ্যানেল ভিডিও #235"
+      ],
+      [
+        "2027-01-09 08:00",
+        "P",
+        "চ্যানেল ভিডিও #237"
+      ],
+      [
+        "2027-01-09 11:00",
+        "P",
+        "চ্যানেল ভিডিও #239"
+      ],
+      [
+        "2027-01-09 17:00",
+        "P",
+        "চ্যানেল ভিডিও #241"
+      ],
+      [
+        "2027-01-09 23:00",
+        "P",
+        "চ্যানেল ভিডিও #243"
+      ],
+      [
+        "2027-01-10 08:00",
+        "P",
+        "চ্যানেল ভিডিও #245"
+      ],
+      [
+        "2027-01-10 11:00",
+        "P",
+        "চ্যানেল ভিডিও #247"
+      ],
+      [
+        "2027-01-10 17:00",
+        "P",
+        "চ্যানেল ভিডিও #249"
+      ],
+      [
+        "2027-01-10 23:00",
+        "P",
+        "চ্যানেল ভিডিও #251"
+      ],
+      [
+        "2027-01-11 08:00",
+        "P",
+        "চ্যানেল ভিডিও #253"
+      ],
+      [
+        "2027-01-11 11:00",
+        "P",
+        "চ্যানেল ভিডিও #255"
+      ],
+      [
+        "2027-01-11 17:00",
+        "P",
+        "চ্যানেল ভিডিও #257"
+      ],
+      [
+        "2027-01-11 23:00",
+        "P",
+        "চ্যানেল ভিডিও #259"
+      ],
+      [
+        "2027-01-12 08:00",
+        "P",
+        "চ্যানেল ভিডিও #261"
+      ],
+      [
+        "2027-01-12 11:00",
+        "P",
+        "চ্যানেল ভিডিও #263"
+      ],
+      [
+        "2027-01-12 17:00",
+        "P",
+        "চ্যানেল ভিডিও #265"
+      ],
+      [
+        "2027-01-12 23:00",
+        "P",
+        "চ্যানেল ভিডিও #267"
+      ],
+      [
+        "2027-01-13 08:00",
+        "P",
+        "চ্যানেল ভিডিও #269"
+      ],
+      [
+        "2027-01-13 11:00",
+        "P",
+        "চ্যানেল ভিডিও #271"
+      ]
+    ]
+  },
+  "last_low_queue_alert": "2026-12-06:empty"
+}

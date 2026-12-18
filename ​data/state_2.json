@@ -1,0 +1,1008 @@
+{
+  "mode": "automatic",
+  "paused": false,
+  "emergency_stop": false,
+  "daily_slots_bst": [
+    "09:30",
+    "13:30",
+    "16:00",
+    "21:00"
+  ],
+  "viral_times_bst": [
+    "16:00",
+    "21:00"
+  ],
+  "queue": [
+    {
+      "msg_id": 23,
+      "file_unique_id": "AgAD5AsAAu2wEUU",
+      "caption": "",
+      "file_size": 1338540,
+      "duration": 12.165,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 24,
+      "file_unique_id": "AgAD6QsAAu2wEUU",
+      "caption": "",
+      "file_size": 641983,
+      "duration": 8.196,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 25,
+      "file_unique_id": "AgAD6gsAAu2wEUU",
+      "caption": "",
+      "file_size": 394448,
+      "duration": 6.292,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 26,
+      "file_unique_id": "AgAD6wsAAu2wEUU",
+      "caption": "",
+      "file_size": 1029544,
+      "duration": 8.127,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 27,
+      "file_unique_id": "AgAD7AsAAu2wEUU",
+      "caption": "",
+      "file_size": 722661,
+      "duration": 6.315,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 28,
+      "file_unique_id": "AgAD7QsAAu2wEUU",
+      "caption": "",
+      "file_size": 774706,
+      "duration": 8.042,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 29,
+      "file_unique_id": "AgAD7wsAAu2wEUU",
+      "caption": "",
+      "file_size": 671450,
+      "duration": 8.056,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 30,
+      "file_unique_id": "AgAD8AsAAu2wEUU",
+      "caption": "",
+      "file_size": 1436268,
+      "duration": 10.133,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 31,
+      "file_unique_id": "AgAD8QsAAu2wEUU",
+      "caption": "",
+      "file_size": 1831839,
+      "duration": 10.111,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 32,
+      "file_unique_id": "AgAD8gsAAu2wEUU",
+      "caption": "",
+      "file_size": 932532,
+      "duration": 9.087,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 33,
+      "file_unique_id": "AgAD8wsAAu2wEUU",
+      "caption": "",
+      "file_size": 1543418,
+      "duration": 10.111,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 34,
+      "file_unique_id": "AgAD9AsAAu2wEUU",
+      "caption": "",
+      "file_size": 1074465,
+      "duration": 9.984,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 35,
+      "file_unique_id": "AgAD9QsAAu2wEUU",
+      "caption": "",
+      "file_size": 1129665,
+      "duration": 10.123,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 36,
+      "file_unique_id": "AgAD9gsAAu2wEUU",
+      "caption": "",
+      "file_size": 795421,
+      "duration": 10.123,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 37,
+      "file_unique_id": "AgAD9wsAAu2wEUU",
+      "caption": "",
+      "file_size": 619228,
+      "duration": 8.056,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 38,
+      "file_unique_id": "AgAD-AsAAu2wEUU",
+      "caption": "",
+      "file_size": 1318529,
+      "duration": 7.103,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 39,
+      "file_unique_id": "AgAD-QsAAu2wEUU",
+      "caption": "",
+      "file_size": 801467,
+      "duration": 6.079,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 40,
+      "file_unique_id": "AgAD-gsAAu2wEUU",
+      "caption": "",
+      "file_size": 801388,
+      "duration": 6.152,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 41,
+      "file_unique_id": "AgAD-wsAAu2wEUU",
+      "caption": "",
+      "file_size": 1245256,
+      "duration": 10.133,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 42,
+      "file_unique_id": "AgAD_AsAAu2wEUU",
+      "caption": "",
+      "file_size": 441025,
+      "duration": 7.638,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 43,
+      "file_unique_id": "AgAD_QsAAu2wEUU",
+      "caption": "",
+      "file_size": 1214333,
+      "duration": 9.705,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 44,
+      "file_unique_id": "AgAD_gsAAu2wEUU",
+      "caption": "",
+      "file_size": 593034,
+      "duration": 9.891,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 45,
+      "file_unique_id": "AgAD_wsAAu2wEUU",
+      "caption": "",
+      "file_size": 460482,
+      "duration": 7.104,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 46,
+      "file_unique_id": "AgAEDAAC7bARRQ",
+      "caption": "",
+      "file_size": 479038,
+      "duration": 10.123,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 47,
+      "file_unique_id": "AgADAQwAAu2wEUU",
+      "caption": "",
+      "file_size": 454090,
+      "duration": 9.287,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 48,
+      "file_unique_id": "AgADAgwAAu2wEUU",
+      "caption": "",
+      "file_size": 925970,
+      "duration": 8.614,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 49,
+      "file_unique_id": "AgADAwwAAu2wEUU",
+      "caption": "",
+      "file_size": 519967,
+      "duration": 7.638,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 50,
+      "file_unique_id": "AgADBAwAAu2wEUU",
+      "caption": "",
+      "file_size": 480661,
+      "duration": 6.338,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 51,
+      "file_unique_id": "AgADBQwAAu2wEUU",
+      "caption": "",
+      "file_size": 431709,
+      "duration": 7.174,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    },
+    {
+      "msg_id": 52,
+      "file_unique_id": "AgADBgwAAu2wEUU",
+      "caption": "",
+      "file_size": 671914,
+      "duration": 8.126,
+      "width": 720,
+      "height": 1280,
+      "retries": 0
+    }
+  ],
+  "uploaded_history": [
+    {
+      "msg_id": 4,
+      "file_unique_id": "AgADvwsAAu2wEUU",
+      "sha256": "7333b49a86deea95f94cbec4bd821eb30484f4b38d825f9daf26218ec82ce788",
+      "video_id": "DY5WlWxjfFE",
+      "title": "Stop Motion Short Film: He Sacrificed It All for a Rose",
+      "is_short": false,
+      "status": "scheduled (2026-12-16 13:30 BST)",
+      "publish_at": "2026-12-16T07:30:00Z",
+      "uploaded_at": "2026-12-16T12:42:18.735750+06:00"
+    },
+    {
+      "msg_id": 5,
+      "file_unique_id": "AgAD9AcAAnoAARBF",
+      "sha256": "1384bd04a7e56d42280be4386ed03522de485c142bcba389babe40f8da470327",
+      "video_id": "HZ43C-QdsMQ",
+      "title": "The ultimate cozy rainy day vibe 🌧️ #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 16:00 BST)",
+      "publish_at": "2026-12-16T10:00:00Z",
+      "uploaded_at": "2026-12-16T12:42:38.295625+06:00"
+    },
+    {
+      "msg_id": 6,
+      "file_unique_id": "AgAD-gcAAnoAARBF",
+      "sha256": "a8801c98c3b9935e3bd21834f1c61cec23285cd867b403d41eaf204f0aa779f6",
+      "video_id": "hUv5RhOQUi8",
+      "title": "What was hidden inside this coconut? #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-16 21:00 BST)",
+      "publish_at": "2026-12-16T15:00:00Z",
+      "uploaded_at": "2026-12-16T12:43:02.651751+06:00"
+    },
+    {
+      "msg_id": 7,
+      "file_unique_id": "AgAD_wcAAnoAARBF",
+      "sha256": "d2696f3d64141e6997e9fafac1adccb03eecd3f8934fbec0dd450ec3c2a20bc0",
+      "video_id": "VUsQZVnvJr4",
+      "title": "Can you write a name with bullets? #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 09:30 BST)",
+      "publish_at": "2026-12-17T03:30:00Z",
+      "uploaded_at": "2026-12-16T12:43:25.679079+06:00"
+    },
+    {
+      "msg_id": 10,
+      "file_unique_id": "AgAD1gsAAu2wEUU",
+      "sha256": "e326d9710814b8e7fb93355514c0244734ebb76ec06c7c968005711c2570663d",
+      "video_id": "74Whc5CO4vk",
+      "title": "Cute baby elephant meets duckling! 🐘 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 13:30 BST)",
+      "publish_at": "2026-12-17T07:30:00Z",
+      "uploaded_at": "2026-12-16T13:29:40.312990+06:00"
+    },
+    {
+      "msg_id": 11,
+      "file_unique_id": "AgAD1wsAAu2wEUU",
+      "sha256": "9e0f008b6082b1e6d7498a5ba68992b5b3c67628391551730ab23dc56145a845",
+      "video_id": "QcZjHxLncgM",
+      "title": "This Him and I lyric art hits so deep 🖤 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 16:00 BST)",
+      "publish_at": "2026-12-17T10:00:00Z",
+      "uploaded_at": "2026-12-16T13:31:00.177573+06:00"
+    },
+    {
+      "msg_id": 14,
+      "file_unique_id": "AgAD2AsAAu2wEUU",
+      "sha256": "f9f28b07551acc90165cc244ecd0ca564fe68e1d4ac96a6caf93e31a1a369e1e",
+      "video_id": "oW_1K6QL8rg",
+      "title": "3D Short Animation about pressure! 🥺 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-17 21:00 BST)",
+      "publish_at": "2026-12-17T15:00:00Z",
+      "uploaded_at": "2026-12-16T13:33:17.101247+06:00"
+    },
+    {
+      "msg_id": 15,
+      "file_unique_id": "AgAD3AsAAu2wEUU",
+      "sha256": "9a7b567054281ac85188b54ad3690fe8cdcc333dd0e4efb16d26e885a9609932",
+      "video_id": "sMbCNzVCVvM",
+      "title": "Cute dancing turtle stole my heart 🐢 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 09:30 BST)",
+      "publish_at": "2026-12-18T03:30:00Z",
+      "uploaded_at": "2026-12-17T15:03:01.404240+06:00"
+    },
+    {
+      "msg_id": 16,
+      "file_unique_id": "AgAD3QsAAu2wEUU",
+      "sha256": "3d18a624ee01085b98d3918c10bfaffb6dc3c58dff9ada2004893422d5e2289c",
+      "video_id": "c-N9eOZJ7aE",
+      "title": "Cute baby turtle finds a secret portal! 🐢 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 13:30 BST)",
+      "publish_at": "2026-12-18T07:30:00Z",
+      "uploaded_at": "2026-12-17T15:05:15.321677+06:00"
+    },
+    {
+      "msg_id": 17,
+      "file_unique_id": "AgAD3gsAAu2wEUU",
+      "sha256": "b5be3504984583ee534834770743a5b953f0d07302cb6de36abd4eb38f2fed47",
+      "video_id": "Db72DX9sxHk",
+      "title": "Cute Turtle Has a Message For You 🐢 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 16:00 BST)",
+      "publish_at": "2026-12-18T10:00:00Z",
+      "uploaded_at": "2026-12-17T15:06:11.909694+06:00"
+    },
+    {
+      "msg_id": 18,
+      "file_unique_id": "AgAD3wsAAu2wEUU",
+      "sha256": "5baa64d4dfe82776968318add57ebda54ecbd4ba5f49826f66a4b1fd557f029c",
+      "video_id": "0Xario-ro54",
+      "title": "Cute winter turtle waves from cozy window 🐢 #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-18 21:00 BST)",
+      "publish_at": "2026-12-18T15:00:00Z",
+      "uploaded_at": "2026-12-17T15:07:47.337048+06:00"
+    },
+    {
+      "msg_id": 19,
+      "file_unique_id": "AgAD4AsAAu2wEUU",
+      "sha256": "62ff6b15d07305252fe8e7e0edf94ef8e692ebae01ecad514feb5eff1e04f8bb",
+      "video_id": "ftkM0CihA4Q",
+      "title": "Baby It Is Cold Outside Turtle Animation #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 09:30 BST)",
+      "publish_at": "2026-12-19T03:30:00Z",
+      "uploaded_at": "2026-12-18T14:59:19.975285+06:00"
+    },
+    {
+      "msg_id": 20,
+      "file_unique_id": "AgAD4QsAAu2wEUU",
+      "sha256": "761756fba16f238bbfae8fccbd5e13c2f738cc785e45faf525838e45fbfb6606",
+      "video_id": "bovdFbUGrgc",
+      "title": "A cute turtle message you needed to see #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 13:30 BST)",
+      "publish_at": "2026-12-19T07:30:00Z",
+      "uploaded_at": "2026-12-18T15:00:18.124424+06:00"
+    },
+    {
+      "msg_id": 21,
+      "file_unique_id": "AgAD4gsAAu2wEUU",
+      "sha256": "a8b9d49646597e93a876918f604c9229d7fa74cbeea551ad55ebdfbef2b99b08",
+      "video_id": "SZkhR_j7LnQ",
+      "title": "Baby turtle crossing a jungle bridge #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 16:00 BST)",
+      "publish_at": "2026-12-19T10:00:00Z",
+      "uploaded_at": "2026-12-18T15:00:40.181321+06:00"
+    },
+    {
+      "msg_id": 22,
+      "file_unique_id": "AgAD4wsAAu2wEUU",
+      "sha256": "e36f51af549b1e1ac221f2c65981e511f2cc639192a4e08add2a7c7820897ad9",
+      "video_id": "j4vuTnOgrDc",
+      "title": "Can this cute baby turtle squeeze under? #Shorts",
+      "is_short": true,
+      "status": "scheduled (2026-12-19 21:00 BST)",
+      "publish_at": "2026-12-19T15:00:00Z",
+      "uploaded_at": "2026-12-18T15:01:53.379855+06:00"
+    }
+  ],
+  "failed_queue": [],
+  "ai_cache": {
+    "AgADvwsAAu2wEUU": {
+      "title": "Stop Motion Short Film: He Sacrificed It All for a Rose",
+      "description": "Watch this emotional stop motion short film as a fragile creature gives his very life to grow a single rose in the barren desert.\n\nA solitary figure carrying life-giving water inside his body finds a tiny sprout surviving in the dry wasteland. To help it survive, he makes the ultimate choice and pours out everything he has.\n\nDid the ending move you? Share your thoughts in the comments and subscribe for more moving animation stories!\n\n#StopMotion #ShortFilm #Animation #EmotionalStory #StopMotionShort",
+      "tags": [
+        "stop motion short film",
+        "stop motion animation",
+        "water creature",
+        "animated short film",
+        "sad stop motion",
+        "emotional animation",
+        "puppet animation",
+        "creature sacrifice",
+        "stop motion puppet",
+        "desert flower animation",
+        "cinematic animation",
+        "short film"
+      ],
+      "is_short": false
+    },
+    "AgAD9AcAAnoAARBF": {
+      "title": "The ultimate cozy rainy day vibe 🌧️ #Shorts",
+      "description": "This is what a cozy rainy day looks like when you love spending peaceful time alone.\n\nWatching movies in bed with warm blankets and city rain outside is the purest form of relaxation.\nEnjoy the moody city views and peaceful solitude from high above the streets.\n\nWhat is your favorite movie to watch on a rainy day? Subscribe for more cozy vibes!\n\n#Shorts #CozyVibes #RainyDay #Solitude #CozyAesthetic",
+      "tags": [
+        "cozy rainy day",
+        "rainy day aesthetic",
+        "rainy day vibes",
+        "cozy apartment rain",
+        "aloneaholic",
+        "spending time alone",
+        "watching movies in bed",
+        "rainy day in the city",
+        "cozy bedroom aesthetic",
+        "peaceful alone time",
+        "cozy vibes",
+        "rain aesthetic",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD-gcAAnoAARBF": {
+      "title": "What was hidden inside this coconut? #Shorts",
+      "description": "You will never guess what was hidden inside this coconut!\n\nA fallen coconut instantly grows into a tree and drops a fresh coconut that opens to reveal an adorable baby duck with a birthday cake.\nThis wholesome 3D animation brings the sweetest birthday surprise to life.\n\nDid this little duckling make you smile today? Subscribe for more cute animated shorts!\n\n#Shorts #CuteAnimation #Duckling #Surprise #HappyBirthday",
+      "tags": [
+        "inside this coconut",
+        "coconut surprise",
+        "cute baby duck",
+        "cute duckling animation",
+        "happy birthday animation",
+        "baby duck birthday",
+        "cute animated shorts",
+        "wholesome 3d animation",
+        "baby duck in coconut",
+        "cute animals animation",
+        "surprise animation",
+        "3d animation shorts",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD_wcAAnoAARBF": {
+      "title": "Can you write a name with bullets? #Shorts",
+      "description": "Watch someone write a name with bullets in the sand and rack the slide in sync with the music.\n\nThis creative bullet art spells out Fahad across the ground in an aesthetic arrangement.\nEvery brass casing is positioned by hand to form each letter cleanly.\n\nWhich name should be created next? Subscribe for more unique visual clips!\n\n#Shorts #BulletArt #CreativeEdits #Cinematic #WriteAName",
+      "tags": [
+        "write a name with bullets",
+        "bullet name art",
+        "spelling name with bullets",
+        "bullet art",
+        "fahad bullet name",
+        "bullet casing art",
+        "creative bullet design",
+        "cinematic edit",
+        "creative edits",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD1gsAAu2wEUU": {
+      "title": "Cute baby elephant meets duckling! 🐘 #Shorts",
+      "description": "Watch a cute baby elephant meets duckling moment that will instantly make you smile.\n\nThis 3D animated short features an adorable baby elephant interacting with a confident little duck by the water. Their funny expressions make this cute animation so entertaining to watch.\n\nDid the cheeky duck surprise you? Subscribe for more adorable 3D animations!\n\n#Shorts #Animation #3DAnimation #CuteAnimals #BabyElephant",
+      "tags": [
+        "cute baby elephant animation",
+        "baby elephant meets duckling",
+        "cute animation shorts",
+        "3d animated animals",
+        "cute baby elephant",
+        "duckling animation",
+        "cute animal cartoon",
+        "funny animated shorts",
+        "3d animal animation",
+        "cute animated story",
+        "animation shorts",
+        "cute cartoons",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD1wsAAu2wEUU": {
+      "title": "This Him and I lyric art hits so deep 🖤 #Shorts",
+      "description": "Experience the beauty of this Him and I lyric art animation connected by a glowing red thread of fate.\n\nDelicate vintage sketches bring the iconic song lyrics to life with atmospheric dark academia vibes. Every detail tells a story of everlasting connection and deep love.\n\nWhich lyric frame is your favorite? Subscribe for more aesthetic art edits!\n\n#Shorts #DarkAcademia #HimAndI #LyricArt #AestheticEdits",
+      "tags": [
+        "him and i lyric art",
+        "him and i aesthetic",
+        "him and i song lyrics",
+        "cross my heart hope to die",
+        "dark academia aesthetic",
+        "aesthetic lyric edit",
+        "g-eazy halsey him and i",
+        "vintage sketch animation",
+        "red string of fate art",
+        "love aesthetic shorts",
+        "aesthetic art reel",
+        "romantic dark art",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD2AsAAu2wEUU": {
+      "title": "3D Short Animation about pressure! 🥺 #Shorts",
+      "description": "This 3D Short Animation perfectly captures how overwhelming daily pressure can feel before you finally shine.\n\nWatch a curly haired girl struggle with balancing heavy life expectations until she steps into the spotlight and triumphs. It is a visually stunning story about overcoming stress and discovering your inner confidence.\n\nHave you ever felt like you are balancing too much at once? Subscribe for more heartwarming animated shorts!\n\n#Shorts #3DAnimation #AnimatedShort #Motivation #ShortFilm",
+      "tags": [
+        "3D Short Animation",
+        "3D animation",
+        "animated short film",
+        "curly hair animation",
+        "life pressure animation",
+        "3D character animation",
+        "relatable animated short",
+        "inspiring 3D story",
+        "animation video",
+        "3D animated story",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3AsAAu2wEUU": {
+      "title": "Cute dancing turtle stole my heart 🐢 #Shorts",
+      "description": "Watch this cute dancing turtle bring instant smiles with its charming dance moves! This adorable 3D animated turtle wearing a oversized straw hat grooved to the music and made a heart gesture just for you. Did this little turtle brighten your day? Comment your favorite part and subscribe for more cute animated Shorts!\n\n#Shorts #CuteTurtle #DancingTurtle #3DAnimation #CuteAnimation",
+      "tags": [
+        "cute dancing turtle",
+        "dancing turtle",
+        "cute turtle dancing",
+        "animated turtle dance",
+        "3d turtle animation",
+        "cute turtle with hat",
+        "turtle heart gesture",
+        "cute 3d character dance",
+        "funny cute turtle",
+        "cute animation",
+        "3d animation",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3QsAAu2wEUU": {
+      "title": "Cute baby turtle finds a secret portal! 🐢 #Shorts",
+      "description": "Cute baby turtle animation of an adorable tiny turtle waking up by a magical glowing beach portal at sunset. Watch this little 3D turtle walk across the sand towards a light-up tunnel. Where do you think this secret portal leads? Subscribe for more cute animated shorts!\n\n#Shorts #3DAnimation #CuteTurtle #BabyTurtle #Animation",
+      "tags": [
+        "cute baby turtle",
+        "cute baby turtle animation",
+        "3d baby turtle",
+        "baby turtle video",
+        "animated baby turtle",
+        "cute turtle animation",
+        "magical portal animation",
+        "3d animated short",
+        "cute 3d animation",
+        "baby sea turtle",
+        "cute animation",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3gsAAu2wEUU": {
+      "title": "Cute Turtle Has a Message For You 🐢 #Shorts",
+      "description": "This cute turtle message will instantly brighten your day with an uplifting reminder on the beach.\n\nA sweet 3D animated baby sea turtle picks up a tied envelope and opens a tiny letter created to bring a smile to your face. It is a wholesome animation reminding you that good things are coming.\n\nDid this sweet note make you smile today? Subscribe for more wholesome animated moments!\n\n#Shorts #CuteAnimation #BabyTurtle #Wholesome #Positivity",
+      "tags": [
+        "cute turtle message",
+        "baby turtle letter",
+        "good things are coming",
+        "cute turtle card",
+        "3d turtle animation",
+        "wholesome turtle short",
+        "cute baby sea turtle",
+        "uplifting animated short",
+        "sea turtle letter",
+        "cute positive animation",
+        "3d animation short",
+        "cute turtle",
+        "wholesome short",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD3wsAAu2wEUU": {
+      "title": "Cute winter turtle waves from cozy window 🐢 #Shorts",
+      "description": "This cute winter turtle is staying cozy inside and waving hello to warm up your frosty snow day!\n\nWatch this adorable 3D animated turtle wearing a knitted beanie peek out from a warm stone cottage window. With a glowing candle and festive wreath inside, this little turtle brings pure heartwarming energy to your feed.\n\nWhich cozy winter activity do you love most? Subscribe for more wholesome animations!\n\n#Shorts #CuteAnimation #WinterVibes #Cozy #BabyTurtle",
+      "tags": [
+        "cute winter turtle",
+        "cute animated turtle",
+        "cozy winter turtle window",
+        "cute turtle wearing beanie",
+        "cute turtle waving animation",
+        "3d animated cute turtle",
+        "cozy winter aesthetic",
+        "wholesome winter animation",
+        "cute turtle",
+        "winter vibes",
+        "cozy animation",
+        "cute animals",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4AsAAu2wEUU": {
+      "title": "Baby It Is Cold Outside Turtle Animation #Shorts",
+      "description": "Watch this cute baby turtle share a cozy red scarf with a pink turtle on a cold evening outside a charming cottage.\n\nThis sweet animated short brings warmth to a chilly night as the two adorable turtles share a comforting moment together. Enjoy the gentle winter animation and touching interaction.\n\nWhat is your favorite way to stay warm when it is cold outside? Subscribe for more cute animated shorts!\n\n#Shorts #TurtleAnimation #CuteAnimation #WinterVibes #BabyItIs",
+      "tags": [
+        "baby it is cold outside",
+        "cute turtle animation",
+        "winter animation shorts",
+        "cute cartoon turtles",
+        "cozy winter shorts",
+        "animated shorts",
+        "cute moments",
+        "turtle scarf video",
+        "sweet animation",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4QsAAu2wEUU": {
+      "title": "A cute turtle message you needed to see #Shorts",
+      "description": "Here is a cute turtle message delivered right to your door.\n\nWatch this wholesome animated turtle step outside with a special letter just to remind you that someone is proud of you.\n\nDid this bring a smile to your face today? Subscribe for more wholesome moments!\n\n#Shorts #CuteTurtle #Wholesome #Animation #Motivation",
+      "tags": [
+        "cute turtle message",
+        "cute turtle letter",
+        "cute turtle proud of you",
+        "wholesome turtle animation",
+        "im proud of you note",
+        "cute 3d turtle",
+        "wholesome animation short",
+        "cute turtle note",
+        "encouraging video",
+        "cute animation",
+        "wholesome video",
+        "3d animation",
+        "shorts"
+      ],
+      "is_short": true
+    },
+    "AgAD4gsAAu2wEUU": {
+      "title": "Baby turtle crossing a jungle bridge #Shorts",
+      "description": "Watch this cute baby turtle crossing a wooden bridge in the jungle. This short animated clip shows an adorable little turtle making its way across a scenic rope bridge surrounded by lush green trees and water. What animal adventure should we watch next? Please like and subscribe for more short animal clips!\n\n#Shorts #BabyTurtle #JungleAdventure #CuteAnimals #Animation",
+      "tags": [
+        "baby turtle crossing a jungle bridge",
+        "cute baby turtle",
+        "baby turtle video",
+        "jungle bridge animation",
+        "cute turtle shorts",
+        "animal adventures",
+        "cute animated animals",
+        "turtle crossing bridge",
+        "baby animal shorts",
+        "animated shorts",
+        "shorts",
+        "turtle",
+        "cute"
+      ],
+      "is_short": true
+    },
+    "AgAD4wsAAu2wEUU": {
+      "title": "Can this cute baby turtle squeeze under? #Shorts",
+      "description": "Watch this cute baby turtle squeeze under a wooden log while exploring the sunny beach. The adorable little sea turtle crawls through the sand and meets a tiny hermit crab along its journey. This 3D animated short brings a heartwarming splash of nature to your feed. Have you ever seen a baby turtle this cute? Subscribe for more sweet animated shorts!\n\n#Shorts #CuteBabyTurtle #SeaTurtle #3DAnimation #CuteAnimals",
+      "tags": [
+        "cute baby turtle",
+        "baby sea turtle",
+        "cute animated turtle",
+        "baby turtle animation",
+        "sea turtle video",
+        "cute baby sea turtle crawling",
+        "3d turtle animation",
+        "adorable baby turtle",
+        "sea turtle on beach",
+        "cute animals",
+        "animation shorts",
+        "3d animation",
+        "shorts"
+      ],
+      "is_short": true
+    }
+  },
+  "scheduled_slots": {
+    "Db72DX9sxHk": "2026-12-18T10:00:00Z",
+    "0Xario-ro54": "2026-12-18T15:00:00Z",
+    "ftkM0CihA4Q": "2026-12-19T03:30:00Z",
+    "bovdFbUGrgc": "2026-12-19T07:30:00Z",
+    "SZkhR_j7LnQ": "2026-12-19T10:00:00Z",
+    "j4vuTnOgrDc": "2026-12-19T15:00:00Z"
+  },
+  "last_channel_msg_id": 54,
+  "last_alert": "",
+  "last_block_notice": "",
+  "usage": {
+    "date": "2026-12-18",
+    "pt_date": "2026-12-18",
+    "utc_date": "2026-12-18",
+    "month": "2026-12",
+    "youtube_units_today": 7,
+    "gemini_requests_today": 4,
+    "groq_requests_today": 4,
+    "groq_audio_sec_today": 48,
+    "telegram_errors_today": 0,
+    "github_minutes_month": 28,
+    "uploads_today": 4,
+    "uploads_month": 15
+  },
+  "pending_manual_schedule": {},
+  "plan": {
+    "updated": "2026-12-18 15:01",
+    "mode": "automatic",
+    "slots": [
+      "09:30",
+      "13:30",
+      "16:00",
+      "21:00"
+    ],
+    "pending": 30,
+    "scheduled": 6,
+    "planned": 30,
+    "items": [
+      [
+        "2026-12-18 16:00",
+        "S",
+        "Cute Turtle Has a Message For You 🐢 #Sho"
+      ],
+      [
+        "2026-12-18 21:00",
+        "S",
+        "Cute winter turtle waves from cozy windo"
+      ],
+      [
+        "2026-12-19 09:30",
+        "S",
+        "Baby It Is Cold Outside Turtle Animation"
+      ],
+      [
+        "2026-12-19 13:30",
+        "S",
+        "A cute turtle message you needed to see "
+      ],
+      [
+        "2026-12-19 16:00",
+        "S",
+        "Baby turtle crossing a jungle bridge #Sh"
+      ],
+      [
+        "2026-12-19 21:00",
+        "S",
+        "Can this cute baby turtle squeeze under?"
+      ],
+      [
+        "2026-12-20 09:30",
+        "P",
+        "চ্যানেল ভিডিও #23"
+      ],
+      [
+        "2026-12-20 13:30",
+        "P",
+        "চ্যানেল ভিডিও #24"
+      ],
+      [
+        "2026-12-20 16:00",
+        "P",
+        "চ্যানেল ভিডিও #25"
+      ],
+      [
+        "2026-12-20 21:00",
+        "P",
+        "চ্যানেল ভিডিও #26"
+      ],
+      [
+        "2026-12-21 09:30",
+        "P",
+        "চ্যানেল ভিডিও #27"
+      ],
+      [
+        "2026-12-21 13:30",
+        "P",
+        "চ্যানেল ভিডিও #28"
+      ],
+      [
+        "2026-12-21 16:00",
+        "P",
+        "চ্যানেল ভিডিও #29"
+      ],
+      [
+        "2026-12-21 21:00",
+        "P",
+        "চ্যানেল ভিডিও #30"
+      ],
+      [
+        "2026-12-22 09:30",
+        "P",
+        "চ্যানেল ভিডিও #31"
+      ],
+      [
+        "2026-12-22 13:30",
+        "P",
+        "চ্যানেল ভিডিও #32"
+      ],
+      [
+        "2026-12-22 16:00",
+        "P",
+        "চ্যানেল ভিডিও #33"
+      ],
+      [
+        "2026-12-22 21:00",
+        "P",
+        "চ্যানেল ভিডিও #34"
+      ],
+      [
+        "2026-12-23 09:30",
+        "P",
+        "চ্যানেল ভিডিও #35"
+      ],
+      [
+        "2026-12-23 13:30",
+        "P",
+        "চ্যানেল ভিডিও #36"
+      ],
+      [
+        "2026-12-23 16:00",
+        "P",
+        "চ্যানেল ভিডিও #37"
+      ],
+      [
+        "2026-12-23 21:00",
+        "P",
+        "চ্যানেল ভিডিও #38"
+      ],
+      [
+        "2026-12-24 09:30",
+        "P",
+        "চ্যানেল ভিডিও #39"
+      ],
+      [
+        "2026-12-24 13:30",
+        "P",
+        "চ্যানেল ভিডিও #40"
+      ],
+      [
+        "2026-12-24 16:00",
+        "P",
+        "চ্যানেল ভিডিও #41"
+      ],
+      [
+        "2026-12-24 21:00",
+        "P",
+        "চ্যানেল ভিডিও #42"
+      ],
+      [
+        "2026-12-25 09:30",
+        "P",
+        "চ্যানেল ভিডিও #43"
+      ],
+      [
+        "2026-12-25 13:30",
+        "P",
+        "চ্যানেল ভিডিও #44"
+      ],
+      [
+        "2026-12-25 16:00",
+        "P",
+        "চ্যানেল ভিডিও #45"
+      ],
+      [
+        "2026-12-25 21:00",
+        "P",
+        "চ্যানেল ভিডিও #46"
+      ],
+      [
+        "2026-12-26 09:30",
+        "P",
+        "চ্যানেল ভিডিও #47"
+      ],
+      [
+        "2026-12-26 13:30",
+        "P",
+        "চ্যানেল ভিডিও #48"
+      ],
+      [
+        "2026-12-26 16:00",
+        "P",
+        "চ্যানেল ভিডিও #49"
+      ],
+      [
+        "2026-12-26 21:00",
+        "P",
+        "চ্যানেল ভিডিও #50"
+      ],
+      [
+        "2026-12-27 09:30",
+        "P",
+        "চ্যানেল ভিডিও #51"
+      ],
+      [
+        "2026-12-27 13:30",
+        "P",
+        "চ্যানেল ভিডিও #52"
+      ]
+    ]
+  },
+  "last_scan_ok": true,
+  "session_backup": {
+    "chat": "-1005636635990",
+    "message_id": 53,
+    "file_id": "BQACAgUAAyEGAAMBT_g9VgADNWsjpRAewaNIj2sUMERHJ2XqBBQbAAIgKAAC6b8gVTFioP8MjpRePQQ",
+    "enc": true,
+    "ts": 1797498128.71013
+  },
+  "last_logo_err_day": "2026-12-16",
+  "last_low_queue_alert": "2026-12-16:empty"
+}
